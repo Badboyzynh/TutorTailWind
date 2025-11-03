@@ -1,0 +1,48 @@
+{
+  "language": "svelte",
+  "objective": "ecommerce",
+  "prompts": [
+    {
+      "id": "svelte-product-catalog",
+      "title": "Catálogo de Produtos Svelte",
+      "description": "Listagem de produtos em Svelte",
+      "content": "Create a ProductCatalog Svelte component using Tailwind CSS. Use {#each} blocks for product iteration with {#key} expressions. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for responsive layout. Add product filtering with reactive statements. Include lazy loading and proper TypeScript interfaces."
+    },
+    {
+      "id": "svelte-product-details",
+      "title": "Detalhes do Produto Svelte",
+      "description": "Página completa de produto",
+      "content": "Build a ProductDetails Svelte component using Tailwind CSS. Use SvelteKit params for product ID. Implement image gallery with reactive image state. Create 'grid grid-cols-1 md:grid-cols-2 gap-8' layout. Add quantity selector and 'Add to Cart' functionality with Svelte stores. Include product reviews and related products."
+    },
+    {
+      "id": "svelte-shopping-cart",
+      "title": "Carrinho de Compras Svelte",
+      "description": "Gerenciamento do carrinho em Svelte",
+      "content": "Create a ShoppingCart Svelte component using Tailwind CSS. Use Svelte writable stores for cart state. Implement {#each} for cart items with remove functionality. Add quantity updates with reactive calculations. Include cart total with derived stores. Add checkout navigation with Svelte transitions."
+    },
+    {
+      "id": "svelte-checkout-form",
+      "title": "Formulário de Checkout Svelte",
+      "description": "Finalização de compra em Svelte",
+      "content": "Build a CheckoutForm Svelte component using Tailwind CSS. Use bind:value for form inputs and reactive validation. Implement multi-step checkout with Svelte transitions. Add payment method selection and order summary. Include form submission with loading states and error handling."
+    },
+    {
+      "id": "svelte-product-filters",
+      "title": "Filtros de Produto Svelte",
+      "description": "Sistema de filtros interativos",
+      "content": "Create a ProductFilters Svelte component using Tailwind CSS. Use reactive variables for filter state. Implement category checkboxes and price range sliders. Add filter application with derived stores. Include filter reset functionality and URL state synchronization."
+    },
+    {
+      "id": "svelte-search-component",
+      "title": "Componente de Busca Svelte",
+      "description": "Busca de produtos com autocomplete",
+      "content": "Build a SearchComponent Svelte component using Tailwind CSS. Implement debounced search with reactive statements. Add search suggestions dropdown with {#if} blocks. Use Svelte transitions for smooth animations. Include search history with localStorage and proper accessibility."
+    },
+    {
+      "id": "svelte-user-reviews",
+      "title": "Sistema de Avaliações Svelte",
+      "description": "Reviews e ratings em Svelte",
+      "content": "Create a UserReviews Svelte component using Tailwind CSS. Use {#each} for reviews with {#key} blocks. Implement review form with bind:value. Add star rating component with reactive state. Include review pagination and average rating calculation with derived stores."
+    }
+  ]
+}

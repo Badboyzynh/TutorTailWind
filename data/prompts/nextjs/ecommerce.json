@@ -1,0 +1,48 @@
+{
+  "language": "nextjs",
+  "objective": "ecommerce",
+  "prompts": [
+    {
+      "id": "nextjs-product-catalog",
+      "title": "Catálogo de Produtos Next.js",
+      "description": "Listagem de produtos em Next.js",
+      "content": "Create a ProductCatalog Next.js component using Tailwind CSS. Use getStaticProps for product data fetching. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for responsive layout. Add Next.js Image components for optimized product images. Include pagination with Next.js Link for SEO-friendly navigation."
+    },
+    {
+      "id": "nextjs-product-details",
+      "title": "Detalhes do Produto Next.js",
+      "description": "Página completa de produto",
+      "content": "Build a ProductDetails Next.js page using Tailwind CSS. Use getStaticPaths and getStaticProps for dynamic routing. Implement image gallery with Next.js Image optimization. Create 'grid grid-cols-1 md:grid-cols-2 gap-8' layout. Add add-to-cart functionality with React state and local storage."
+    },
+    {
+      "id": "nextjs-shopping-cart",
+      "title": "Carrinho de Compras Next.js",
+      "description": "Gerenciamento do carrinho em Next.js",
+      "content": "Create a ShoppingCart Next.js component using Tailwind CSS. Use React Context or Zustand for cart state management. Implement cart items with Next.js Image components. Add quantity controls and remove functionality. Include cart total calculation and Next.js Link to checkout page."
+    },
+    {
+      "id": "nextjs-checkout-form",
+      "title": "Formulário de Checkout Next.js",
+      "description": "Finalização de compra em Next.js",
+      "content": "Build a CheckoutForm Next.js component using Tailwind CSS. Use React Hook Form for form management. Implement multi-step checkout with React state. Add payment integration with Stripe or similar. Include order summary and form validation with proper error messages."
+    },
+    {
+      "id": "nextjs-product-filters",
+      "title": "Filtros de Produto Next.js",
+      "description": "Sistema de filtros interativos",
+      "content": "Create a ProductFilters Next.js component using Tailwind CSS. Use URL search params for filter state. Implement category and price range filters. Add filter application with Next.js router for SEO. Include clear filters functionality and filter persistence across navigation."
+    },
+    {
+      "id": "nextjs-search-component",
+      "title": "Componente de Busca Next.js",
+      "description": "Busca de produtos com autocomplete",
+      "content": "Build a SearchComponent Next.js component using Tailwind CSS. Implement search with debounced API calls. Add search suggestions dropdown with proper positioning. Use Next.js Link for search result navigation. Include search history and recent searches functionality."
+    },
+    {
+      "id": "nextjs-user-reviews",
+      "title": "Sistema de Avaliações Next.js",
+      "description": "Reviews e ratings em Next.js",
+      "content": "Create a UserReviews Next.js component using Tailwind CSS. Use getStaticProps for review data. Implement star rating component with React state. Add review form with validation. Include pagination for large review lists and average rating calculation."
+    }
+  ]
+}

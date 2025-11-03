@@ -1,0 +1,48 @@
+{
+  "language": "vue",
+  "objective": "blog",
+  "prompts": [
+    {
+      "id": "vue-blog-layout",
+      "title": "Layout de Blog Vue",
+      "description": "Estrutura base para blog em Vue.js",
+      "content": "Create a Vue blog layout component using Tailwind CSS. Use 'min-h-screen bg-gray-50' for background. Structure with header, main, and footer using Vue slots. Implement responsive navigation with Vue reactive data for mobile menu. Add proper meta tags with Vue Meta for SEO optimization."
+    },
+    {
+      "id": "vue-blog-post-card",
+      "title": "Card de Post Vue",
+      "description": "Preview de artigos em Vue.js",
+      "content": "Build a Vue BlogPostCard component using Tailwind CSS. Use v-for for post iteration with proper key attributes. Implement 'bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl' styling. Include featured image with Vue lazy loading. Add post metadata with Vue computed properties for date formatting."
+    },
+    {
+      "id": "vue-blog-post-page",
+      "title": "Página de Post Completo Vue",
+      "description": "Layout completo de artigo",
+      "content": "Create a Vue BlogPostPage component using Tailwind CSS. Use Vue Router params for dynamic routing. Implement 'max-w-4xl mx-auto px-4 py-8' content width. Add table of contents with Vue scroll spy functionality. Include social sharing and related posts with Vue Router navigation."
+    },
+    {
+      "id": "vue-blog-sidebar",
+      "title": "Sidebar do Blog Vue",
+      "description": "Barra lateral com widgets",
+      "content": "Build a Vue BlogSidebar component using Tailwind CSS. Use v-for for recent posts and categories. Implement newsletter signup with Vue reactive form. Add search functionality with v-model debounced input. Include tag cloud with proper Vue event handling."
+    },
+    {
+      "id": "vue-blog-categories",
+      "title": "Página de Categorias Vue",
+      "description": "Listagem por categoria",
+      "content": "Create a Vue BlogCategories component using Tailwind CSS. Use v-for for category iteration with proper key attributes. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for category cards. Add category post count with Vue computed properties. Include breadcrumb navigation with Vue Router."
+    },
+    {
+      "id": "vue-blog-search",
+      "title": "Página de Busca Vue",
+      "description": "Interface de busca de conteúdo",
+      "content": "Build a Vue BlogSearch component using Tailwind CSS. Implement debounced search with Vue watchers. Use v-if for conditional rendering of results. Add search results with v-for iteration. Include pagination component with Vue reactive page state."
+    },
+    {
+      "id": "vue-blog-author",
+      "title": "Página do Autor Vue",
+      "description": "Perfil de autor do blog",
+      "content": "Create a Vue BlogAuthor component using Tailwind CSS. Use Vue Router params for author ID. Implement author profile with Vue reactive data. Use v-for for author posts list. Add author stats with computed properties. Include follow functionality with Vue Pinia store."
+    }
+  ]
+}

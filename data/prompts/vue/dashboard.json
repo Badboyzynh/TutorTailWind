@@ -1,0 +1,48 @@
+{
+  "language": "vue",
+  "objective": "dashboard",
+  "prompts": [
+    {
+      "id": "vue-dashboard-layout",
+      "title": "Layout de Dashboard Vue",
+      "description": "Estrutura base para painel administrativo",
+      "content": "Create a Vue dashboard layout component using Tailwind CSS. Use 'flex h-screen' for main container with sidebar and main content. Implement responsive sidebar with Vue reactive data for mobile toggle. Use Vue Router for navigation with router-link components. Add proper TypeScript composition API for state management."
+    },
+    {
+      "id": "vue-stats-cards",
+      "title": "Cards de Estatísticas Vue",
+      "description": "Componentes para métricas do dashboard",
+      "content": "Build Vue stats card components using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6' for responsive grid. Implement props for dynamic data binding. Add computed properties for trend calculations. Include chart icons and conditional styling based on data values with Vue directives."
+    },
+    {
+      "id": "vue-data-table",
+      "title": "Tabela de Dados Vue",
+      "description": "Componente de tabela com funcionalidades",
+      "content": "Create a Vue data table component using Tailwind CSS. Use v-for for row iteration with proper key attributes. Implement sorting with Vue methods and reactive sort state. Add pagination component with Vue data properties. Include search functionality with v-model and computed filters."
+    },
+    {
+      "id": "vue-charts",
+      "title": "Gráficos e Visualizações Vue",
+      "description": "Componentes de gráficos para dashboard",
+      "content": "Build Vue chart components using Tailwind CSS and Chart.js. Use 'grid grid-cols-1 lg:grid-cols-2 gap-6' for layout. Implement reactive chart data updates with Vue watchers. Add chart containers with 'bg-white rounded-lg shadow-md p-6'. Include chart legends and responsive behavior."
+    },
+    {
+      "id": "vue-user-management",
+      "title": "Gerenciamento de Usuários Vue",
+      "description": "CRUD de usuários em Vue.js",
+      "content": "Create Vue user management components using Tailwind CSS. Use v-for for user list with proper key attributes. Implement user form with v-model for two-way binding. Add role management with select dropdowns. Include search and filter functionality with computed properties."
+    },
+    {
+      "id": "vue-notifications",
+      "title": "Sistema de Notificações Vue",
+      "description": "Painel de alertas e notificações",
+      "content": "Build Vue notification components using Tailwind CSS. Use v-for for notification iteration. Implement different notification types with reactive styling. Add dismiss functionality with Vue methods. Create notification store with Pinia for state management."
+    },
+    {
+      "id": "vue-settings",
+      "title": "Página de Configurações Vue",
+      "description": "Interface de configurações do sistema",
+      "content": "Create Vue settings components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement reactive forms with v-model. Add file upload component with Vue refs. Include toggle switches and select dropdowns. Add form validation and save functionality."
+    }
+  ]
+}

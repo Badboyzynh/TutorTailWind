@@ -1,0 +1,46 @@
+{
+  "languages": [
+    {
+      "id": "react",
+      "name": "React",
+      "description": "Framework JavaScript para interfaces web",
+      "icon": "⚛️",
+      "frameworks": ["Next.js", "Vite", "Create React App"]
+    },
+    {
+      "id": "vue",
+      "name": "Vue.js",
+      "description": "Framework progressivo para interfaces web",
+      "icon": "💚",
+      "frameworks": ["Nuxt.js", "Vite", "Vue CLI"]
+    },
+    {
+      "id": "angular",
+      "name": "Angular",
+      "description": "Framework TypeScript para aplicações web",
+      "icon": "🅰️",
+      "frameworks": ["Angular CLI"]
+    },
+    {
+      "id": "html",
+      "name": "HTML/CSS Puro",
+      "description": "Desenvolvimento web sem frameworks",
+      "icon": "🌐",
+      "frameworks": ["Vite", "Parcel", "Webpack"]
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "description": "Framework compilador para interfaces web",
+      "icon": "🧡",
+      "frameworks": ["SvelteKit"]
+    },
+    {
+      "id": "nextjs",
+      "name": "Next.js",
+      "description": "Framework React para produção",
+      "icon": "▲",
+      "frameworks": ["Next.js"]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "language": "html",
+  "objective": "saas",
+  "prompts": [
+    {
+      "id": "html-pricing",
+      "title": "Página de Preços HTML",
+      "description": "Tabela de preços para SaaS",
+      "content": "Create a pricing page using HTML and Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto'. Each pricing card with 'bg-white rounded-lg shadow-xl border-2'. Use proper table or list elements for features. Add popular plan highlighting with CSS. Include toggle for monthly/yearly with radio buttons."
+    },
+    {
+      "id": "html-user-dashboard",
+      "title": "Dashboard do Usuário HTML",
+      "description": "Painel principal do SaaS",
+      "content": "Build a user dashboard using HTML5 and Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-4 gap-6'. Implement sidebar navigation with proper nav element. Add welcome section with user data. Include quick stats and activity feed with proper semantic markup."
+    },
+    {
+      "id": "html-onboarding",
+      "title": "Fluxo de Onboarding HTML",
+      "description": "Processo de configuração inicial",
+      "content": "Create an onboarding flow using HTML and Tailwind CSS. Implement step indicator with progress bar. Use form elements for each step. Add proper form validation with HTML5 attributes. Implement progress persistence with localStorage. Include skip options and proper navigation."
+    },
+    {
+      "id": "html-account-settings",
+      "title": "Configurações da Conta HTML",
+      "description": "Gerenciamento de conta e preferências",
+      "content": "Build account settings using HTML form elements and Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement tabbed interface with radio buttons and CSS. Create settings forms with proper input types. Add file upload with proper form structure."
+    },
+    {
+      "id": "html-features-showcase",
+      "title": "Demonstração de Recursos HTML",
+      "description": "Showcase das funcionalidades",
+      "content": "Create features showcase using HTML and Tailwind CSS. Use alternating layouts with CSS Grid. Add feature descriptions with proper heading hierarchy. Include screenshots with proper alt text. Implement call-to-action sections with anchor elements."
+    },
+    {
+      "id": "html-billing",
+      "title": "Sistema de Cobrança HTML",
+      "description": "Gerenciamento de assinaturas",
+      "content": "Build billing system using HTML form elements and Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement subscription management with proper forms. Add billing history with table elements. Create payment method forms with proper input types."
+    },
+    {
+      "id": "html-admin-panel",
+      "title": "Painel Administrativo HTML",
+      "description": "Interface para administradores",
+      "content": "Create admin panel using HTML and Tailwind CSS. Use 'flex h-screen bg-gray-100' layout. Implement admin navigation with proper nav structure. Build user management tables with proper table elements. Add settings forms and proper form validation."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "language": "react",
+  "objective": "mobile",
+  "prompts": [
+    {
+      "id": "react-native-setup",
+      "title": "Setup React Native + Tailwind",
+      "description": "Configuração do projeto React Native com Tailwind CSS",
+      "content": "Create a React Native project using Expo CLI with TypeScript. Install Tailwind CSS with 'tailwindcss-react-native' or 'nativewind'. Configure the tailwind.config.js for mobile breakpoints. Set up proper folder structure with components, screens, and navigation. Implement SafeAreaView for proper mobile layout and status bar handling."
+    },
+    {
+      "id": "mobile-navigation",
+      "title": "Navegação Mobile",
+      "description": "Sistema de navegação para app mobile",
+      "content": "Implement React Navigation with stack and tab navigators. Use 'createStackNavigator' for screen transitions and 'createBottomTabNavigator' for main app navigation. Add proper header styling with 'headerStyle' and 'headerTintColor'. Implement deep linking with proper URL schemes. Add navigation guards and authentication flows."
+    },
+    {
+      "id": "mobile-ui-components",
+      "title": "Componentes UI Mobile",
+      "description": "Componentes essenciais para interface mobile",
+      "content": "Create reusable mobile components using Tailwind CSS. Build Button, Card, Input, and Modal components with proper touch targets (44px minimum). Implement platform-specific styling with Platform.select(). Add proper accessibility with accessibilityLabel and accessibilityRole. Use TouchableOpacity for interactive elements with proper feedback."
+    },
+    {
+      "id": "mobile-forms",
+      "title": "Formulários Mobile",
+      "description": "Formulários otimizados para mobile",
+      "content": "Build mobile forms using React Hook Form with proper validation. Implement keyboard-aware scrolling with KeyboardAvoidingView. Add input types optimized for mobile (email, phone, number). Use proper input styling with 'border border-gray-300 rounded-lg px-4 py-3'. Add form submission with loading states and error handling."
+    },
+    {
+      "id": "mobile-api-integration",
+      "title": "Integração com API",
+      "description": "Consumo de APIs em app mobile",
+      "content": "Implement API integration using Axios or Fetch API. Add proper error handling and loading states. Use React Query or SWR for data fetching and caching. Implement offline support with AsyncStorage. Add proper TypeScript interfaces for API responses. Handle network connectivity with NetInfo."
+    },
+    {
+      "id": "mobile-storage",
+      "title": "Armazenamento Local",
+      "description": "Persistência de dados no dispositivo",
+      "content": "Implement local storage using AsyncStorage for key-value data. Use SQLite with react-native-sqlite-storage for complex data. Add data synchronization with remote APIs. Implement user preferences and app settings storage. Add proper error handling for storage operations and data migration strategies."
+    },
+    {
+      "id": "mobile-deployment",
+      "title": "Build e Deployment",
+      "description": "Preparação para publicação nas stores",
+      "content": "Configure app.json and eas.json for Expo Application Services. Set up proper app icons and splash screens. Implement proper versioning and build numbers. Configure environment variables for different build variants. Add proper app store metadata and screenshots. Implement code signing and security best practices."
+    }
+  ]
+}

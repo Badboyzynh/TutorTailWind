@@ -1,0 +1,48 @@
+{
+  "language": "svelte",
+  "objective": "blog",
+  "prompts": [
+    {
+      "id": "svelte-blog-layout",
+      "title": "Layout de Blog Svelte",
+      "description": "Estrutura base para blog em Svelte",
+      "content": "Create a BlogLayout Svelte component using Tailwind CSS. Use 'min-h-screen bg-gray-50' for background. Structure with header, main, and footer using Svelte slots. Implement responsive navigation with reactive mobile menu state. Add proper typography with 'font-serif' and 'font-bold' classes. Include skip links for accessibility."
+    },
+    {
+      "id": "svelte-blog-post-card",
+      "title": "Card de Post Svelte",
+      "description": "Preview de artigos em Svelte",
+      "content": "Build a BlogPostCard Svelte component using Tailwind CSS. Use {#each} blocks for post iteration. Implement 'bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl' styling. Include featured image with 'aspect-video object-cover'. Add post metadata with reactive date formatting. Include read more link with proper routing."
+    },
+    {
+      "id": "svelte-blog-post-page",
+      "title": "Página de Post Completo Svelte",
+      "description": "Layout completo de artigo",
+      "content": "Create a BlogPostPage Svelte component using Tailwind CSS. Use SvelteKit $page.params for post ID. Implement 'max-w-4xl mx-auto px-4 py-8' content width. Structure with header containing reactive post data. Add table of contents with anchor links. Include social sharing and related posts sections."
+    },
+    {
+      "id": "svelte-blog-sidebar",
+      "title": "Sidebar do Blog Svelte",
+      "description": "Barra lateral com widgets",
+      "content": "Build a BlogSidebar Svelte component using Tailwind CSS. Use {#each} for recent posts and categories. Implement newsletter signup form with bind:value. Add search functionality with reactive search state. Include tag cloud with proper styling and hover effects."
+    },
+    {
+      "id": "svelte-blog-categories",
+      "title": "Página de Categorias Svelte",
+      "description": "Listagem por categoria",
+      "content": "Create a BlogCategories Svelte component using Tailwind CSS. Use {#each} for category iteration with {#key} blocks. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for category cards. Add category post count with reactive calculations. Include breadcrumb navigation with SvelteKit routing."
+    },
+    {
+      "id": "svelte-blog-search",
+      "title": "Página de Busca Svelte",
+      "description": "Interface de busca de conteúdo",
+      "content": "Build a BlogSearch Svelte component using Tailwind CSS. Implement debounced search with reactive statements. Use {#if} blocks for conditional rendering. Add search results with {#each} iteration. Include pagination component with reactive page state. Add 'no results' state with helpful suggestions."
+    },
+    {
+      "id": "svelte-blog-author",
+      "title": "Página do Autor Svelte",
+      "description": "Perfil de autor do blog",
+      "content": "Create a BlogAuthor Svelte component using Tailwind CSS. Use SvelteKit params for author ID. Implement author profile with reactive data. Use {#each} for author posts list. Add author stats with derived stores. Include follow functionality with reactive state management."
+    }
+  ]
+}

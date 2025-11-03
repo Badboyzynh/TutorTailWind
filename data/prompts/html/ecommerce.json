@@ -1,0 +1,48 @@
+{
+  "language": "html",
+  "objective": "ecommerce",
+  "prompts": [
+    {
+      "id": "html-product-catalog",
+      "title": "Catálogo de Produtos HTML",
+      "description": "Listagem de produtos em HTML/CSS",
+      "content": "Create a product catalog using HTML5 semantic elements and Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for responsive layout. Each product card with 'bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow'. Include product image with proper alt text, title, price, and 'Add to Cart' button with onclick handlers."
+    },
+    {
+      "id": "html-product-details",
+      "title": "Detalhes do Produto HTML",
+      "description": "Página completa de produto",
+      "content": "Build a product details page using HTML5 and Tailwind CSS. Use 'max-w-6xl mx-auto space-y-8' for layout. Implement image gallery with thumbnail navigation. Create 'grid grid-cols-1 md:grid-cols-2 gap-8' layout. Include product title, price, description, size/color selectors, and quantity controls with proper form elements."
+    },
+    {
+      "id": "html-shopping-cart",
+      "title": "Carrinho de Compras HTML",
+      "description": "Gerenciamento do carrinho em HTML",
+      "content": "Create a shopping cart using HTML table elements and Tailwind CSS. Use 'space-y-4' for cart items. Each cart item with product image, name, price, quantity input, and remove button. Show cart total with 'text-xl font-bold text-green-600'. Include 'Checkout' button with proper form submission."
+    },
+    {
+      "id": "html-checkout-form",
+      "title": "Formulário de Checkout HTML",
+      "description": "Finalização de compra em HTML",
+      "content": "Build a checkout form using HTML form elements and Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-8' for layout. Implement shipping form with proper input types and labels. Add payment method selection with radio buttons. Include order summary with proper semantic HTML and form validation."
+    },
+    {
+      "id": "html-product-filters",
+      "title": "Filtros de Produto HTML",
+      "description": "Sistema de filtros interativos",
+      "content": "Create a product filters section using HTML form elements and Tailwind CSS. Use 'space-y-4' for filter sections. Implement category checkboxes, price range inputs, and brand selectors. Add 'Clear Filters' and 'Apply Filters' buttons. Include proper form structure and accessibility attributes."
+    },
+    {
+      "id": "html-search-component",
+      "title": "Componente de Busca HTML",
+      "description": "Busca de produtos com HTML",
+      "content": "Build a search component using HTML input and Tailwind CSS. Create search form with 'relative' positioning. Use proper input attributes and datalist for suggestions. Implement search results display with proper heading hierarchy. Add 'no results found' message and search suggestions."
+    },
+    {
+      "id": "html-user-reviews",
+      "title": "Sistema de Avaliações HTML",
+      "description": "Reviews e ratings em HTML",
+      "content": "Create a user reviews section using HTML5 and Tailwind CSS. Use proper article elements for each review. Implement star ratings with SVG icons. Add review form with textarea and rating inputs. Include review pagination and average rating display with proper semantic markup."
+    }
+  ]
+}

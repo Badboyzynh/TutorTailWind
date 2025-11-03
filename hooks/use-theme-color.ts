@@ -4,18 +4,30 @@
  */
 
 import { Colors } from '@/constants/theme';
-import { useColorScheme } from '@/hooks/use-color-scheme';
 
 export function useThemeColor(
   props: { light?: string; dark?: string },
-  colorName: keyof typeof Colors.light & keyof typeof Colors.dark
+  colorName: string
 ) {
-  const theme = useColorScheme() ?? 'light';
+  // Force light theme for this app
+  const theme = 'dark' as const;
   const colorFromProps = props[theme];
 
   if (colorFromProps) {
     return colorFromProps;
   } else {
-    return Colors[theme][colorName];
+    // Map color names to our theme
+    const colorMap: Record<string, string> = {
+      text: Colors.text.primary,
+      background: Colors.background.primary,
+      tint: Colors.interactive.primary,
+      icon: Colors.text.secondary,
+      tabIconDefault: Colors.text.secondary,
+      tabIconSelected: Colors.interactive.primary,
+      card: Colors.background.card,
+      border: Colors.interactive.border,
+      shadow: Colors.interactive.border,
+    };
+    return colorMap[colorName] || Colors.text.primary;
   }
 }

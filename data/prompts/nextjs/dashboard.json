@@ -1,0 +1,48 @@
+{
+  "language": "nextjs",
+  "objective": "dashboard",
+  "prompts": [
+    {
+      "id": "nextjs-dashboard-layout",
+      "title": "Layout de Dashboard Next.js",
+      "description": "Estrutura base para painel administrativo",
+      "content": "Create a DashboardLayout Next.js component using Tailwind CSS. Use 'flex h-screen' for main container with sidebar and main content. Implement responsive sidebar with Next.js Link navigation. Add header with user menu and notifications. Use Next.js dynamic imports for code splitting and performance optimization."
+    },
+    {
+      "id": "nextjs-stats-cards",
+      "title": "Cards de Estatísticas Next.js",
+      "description": "Componentes para métricas do dashboard",
+      "content": "Build StatsCards Next.js components using Tailwind CSS. Use getServerSideProps for real-time data fetching. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6' layout. Add chart icons and trend indicators. Include proper loading states and error boundaries."
+    },
+    {
+      "id": "nextjs-data-table",
+      "title": "Tabela de Dados Next.js",
+      "description": "Componente de tabela com funcionalidades",
+      "content": "Create a DataTable Next.js component using Tailwind CSS. Use SWR or React Query for data fetching. Implement sorting and filtering with URL state management. Add pagination with Next.js Link for SEO. Include export functionality and proper TypeScript typing for table data."
+    },
+    {
+      "id": "nextjs-charts",
+      "title": "Gráficos e Visualizações Next.js",
+      "description": "Componentes de gráficos para dashboard",
+      "content": "Build Charts Next.js components using Tailwind CSS and Chart.js. Use dynamic imports to reduce bundle size. Implement 'grid grid-cols-1 lg:grid-cols-2 gap-6' for layout. Add chart data fetching with SWR. Include responsive charts and proper accessibility attributes."
+    },
+    {
+      "id": "nextjs-user-management",
+      "title": "Gerenciamento de Usuários Next.js",
+      "description": "CRUD de usuários em Next.js",
+      "content": "Create UserManagement Next.js components using Tailwind CSS. Use API routes for CRUD operations. Implement user list with pagination and search. Add user form with React Hook Form validation. Include role-based access control and proper error handling."
+    },
+    {
+      "id": "nextjs-notifications",
+      "title": "Sistema de Notificações Next.js",
+      "description": "Painel de alertas e notificações",
+      "content": "Build Notifications Next.js components using Tailwind CSS. Use SWR for real-time notification fetching. Implement notification types with color coding. Add mark as read functionality. Include notification preferences and proper ARIA live regions for accessibility."
+    },
+    {
+      "id": "nextjs-settings",
+      "title": "Página de Configurações Next.js",
+      "description": "Interface de configurações do sistema",
+      "content": "Create Settings Next.js components using Tailwind CSS. Use API routes for settings persistence. Implement tabbed interface with Next.js routing. Add file upload with Next.js Image optimization. Include form validation and real-time saving with optimistic updates."
+    }
+  ]
+}

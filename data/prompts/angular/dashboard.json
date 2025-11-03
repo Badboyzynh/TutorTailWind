@@ -1,0 +1,48 @@
+{
+  "language": "angular",
+  "objective": "dashboard",
+  "prompts": [
+    {
+      "id": "angular-dashboard-layout",
+      "title": "Layout de Dashboard Angular",
+      "description": "Estrutura base para painel administrativo",
+      "content": "Create an Angular dashboard layout component using Tailwind CSS. Use 'flex h-screen' for main container with sidebar and main content. Implement responsive sidebar with 'w-64 bg-gray-800 text-white fixed left-0'. Create header component with user menu and notifications. Use Angular Router for navigation and implement route guards for authentication."
+    },
+    {
+      "id": "angular-stats-cards",
+      "title": "Cards de Estatísticas Angular",
+      "description": "Componentes para métricas do dashboard",
+      "content": "Build Angular stats card components using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6' for responsive grid. Each card with 'bg-white rounded-lg shadow-md p-6 hover:shadow-lg'. Implement @Input() decorators for dynamic data. Add chart icons and trend indicators with conditional styling based on data values."
+    },
+    {
+      "id": "angular-data-table",
+      "title": "Tabela de Dados Angular",
+      "description": "Componente de tabela com funcionalidades",
+      "content": "Create an Angular data table component using Tailwind CSS. Use 'overflow-x-auto' for responsiveness. Implement sorting with click handlers and sort indicators. Add pagination component with page size options. Use *ngFor for data iteration and implement search/filter functionality. Include action buttons for CRUD operations."
+    },
+    {
+      "id": "angular-charts",
+      "title": "Gráficos e Visualizações Angular",
+      "description": "Componentes de gráficos para dashboard",
+      "content": "Build Angular chart components using Tailwind CSS and Chart.js or similar library. Use 'grid grid-cols-1 lg:grid-cols-2 gap-6' for layout. Implement line, bar, and pie charts with proper styling. Create chart containers with 'bg-white rounded-lg shadow-md p-6'. Add chart legends, tooltips, and responsive behavior."
+    },
+    {
+      "id": "angular-user-management",
+      "title": "Gerenciamento de Usuários Angular",
+      "description": "CRUD de usuários em Angular",
+      "content": "Create Angular user management components using Tailwind CSS. Implement user list with *ngFor and user cards. Build user form component with reactive forms and validation. Add role-based permissions with *ngIf directives. Include search and filter functionality. Implement modal dialogs for user actions."
+    },
+    {
+      "id": "angular-notifications",
+      "title": "Sistema de Notificações Angular",
+      "description": "Painel de alertas e notificações",
+      "content": "Build Angular notification components using Tailwind CSS. Use 'space-y-3' for notification list. Implement different notification types with color-coded borders. Add dismiss functionality with click handlers. Create notification service for state management. Include toast notifications with Angular animations."
+    },
+    {
+      "id": "angular-settings",
+      "title": "Página de Configurações Angular",
+      "description": "Interface de configurações do sistema",
+      "content": "Create Angular settings components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement reactive forms for settings. Add file upload for profile pictures. Create toggle switches and select dropdowns. Include form validation and save functionality with loading states."
+    }
+  ]
+}

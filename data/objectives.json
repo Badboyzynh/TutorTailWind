@@ -1,0 +1,53 @@
+{
+  "objectives": [
+    {
+      "id": "landing-page",
+      "name": "Landing Page",
+      "description": "Página única para apresentar produto/serviço",
+      "icon": "🚀",
+      "difficulty": "Iniciante"
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-commerce",
+      "description": "Loja online com catálogo e checkout",
+      "icon": "🛒",
+      "difficulty": "Intermediário"
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard/Admin",
+      "description": "Painel de controle com dados e gráficos",
+      "icon": "📊",
+      "difficulty": "Avançado"
+    },
+    {
+      "id": "blog",
+      "name": "Blog/Conteúdo",
+      "description": "Site para artigos e conteúdo",
+      "icon": "📝",
+      "difficulty": "Iniciante"
+    },
+    {
+      "id": "portfolio",
+      "name": "Portfólio",
+      "description": "Site pessoal para mostrar trabalhos",
+      "icon": "🎨",
+      "difficulty": "Iniciante"
+    },
+    {
+      "id": "saas",
+      "name": "SaaS/App Web",
+      "description": "Aplicação web como serviço",
+      "icon": "💼",
+      "difficulty": "Avançado"
+    },
+    {
+      "id": "mobile",
+      "name": "App Mobile",
+      "description": "Aplicativo mobile híbrido",
+      "icon": "📱",
+      "difficulty": "Intermediário"
+    }
+  ]
+}

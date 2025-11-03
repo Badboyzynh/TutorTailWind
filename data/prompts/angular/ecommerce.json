@@ -1,0 +1,48 @@
+{
+  "language": "angular",
+  "objective": "ecommerce",
+  "prompts": [
+    {
+      "id": "angular-product-catalog",
+      "title": "Catálogo de Produtos Angular",
+      "description": "Listagem de produtos em Angular",
+      "content": "Create a ProductCatalog Angular component using Tailwind CSS. Use *ngFor for product iteration with trackBy function. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for responsive layout. Add Angular HttpClient for API integration. Include pagination with Angular Material or custom implementation."
+    },
+    {
+      "id": "angular-product-details",
+      "title": "Detalhes do Produto Angular",
+      "description": "Página completa de produto",
+      "content": "Build a ProductDetails Angular component using Tailwind CSS. Use ActivatedRoute for dynamic routing. Implement image gallery with Angular reactive forms. Create 'grid grid-cols-1 md:grid-cols-2 gap-8' layout. Add add-to-cart functionality with Angular services and RxJS."
+    },
+    {
+      "id": "angular-shopping-cart",
+      "title": "Carrinho de Compras Angular",
+      "description": "Gerenciamento do carrinho em Angular",
+      "content": "Create a ShoppingCart Angular component using Tailwind CSS. Use Angular services with BehaviorSubject for cart state. Implement *ngFor for cart items with remove functionality. Add quantity controls with reactive forms. Include cart total calculation with Angular pipes."
+    },
+    {
+      "id": "angular-checkout-form",
+      "title": "Formulário de Checkout Angular",
+      "description": "Finalização de compra em Angular",
+      "content": "Build a CheckoutForm Angular component using Tailwind CSS. Use reactive forms with FormBuilder and form arrays. Implement multi-step checkout with Angular router. Add payment integration with proper validation. Include order summary and form submission with Angular HttpClient."
+    },
+    {
+      "id": "angular-product-filters",
+      "title": "Filtros de Produto Angular",
+      "description": "Sistema de filtros interativos",
+      "content": "Create a ProductFilters Angular component using Tailwind CSS. Use reactive forms for filter state. Implement category and price range filters. Add filter application with Angular router query params. Include filter reset functionality and proper TypeScript interfaces."
+    },
+    {
+      "id": "angular-search-component",
+      "title": "Componente de Busca Angular",
+      "description": "Busca de produtos com autocomplete",
+      "content": "Build a SearchComponent Angular component using Tailwind CSS. Implement debounced search with RxJS operators. Add search suggestions with Angular Material autocomplete. Use Angular router for search result navigation. Include search history with localStorage."
+    },
+    {
+      "id": "angular-user-reviews",
+      "title": "Sistema de Avaliações Angular",
+      "description": "Reviews e ratings em Angular",
+      "content": "Create a UserReviews Angular component using Tailwind CSS. Use *ngFor for reviews with proper trackBy. Implement review form with reactive forms. Add star rating component with Angular directives. Include review pagination and average rating calculation with Angular pipes."
+    }
+  ]
+}

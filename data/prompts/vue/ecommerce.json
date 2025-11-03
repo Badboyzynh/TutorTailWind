@@ -1,0 +1,48 @@
+{
+  "language": "vue",
+  "objective": "ecommerce",
+  "prompts": [
+    {
+      "id": "vue-product-catalog",
+      "title": "Catálogo de Produtos Vue",
+      "description": "Listagem de produtos em Vue.js",
+      "content": "Create a ProductCatalog Vue component using Tailwind CSS. Use v-for to iterate through products array. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for responsive layout. Each product card with 'bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow'. Include product image, title, price with 'text-green-600 font-bold', and 'Add to Cart' button with Vue click handlers."
+    },
+    {
+      "id": "vue-product-details",
+      "title": "Detalhes do Produto Vue",
+      "description": "Página completa de produto",
+      "content": "Build a ProductDetails Vue component with Tailwind CSS. Use props to receive product data. Implement image gallery with v-for and active image state. Create 'grid grid-cols-1 md:grid-cols-2 gap-8' layout. Include product title, price, description, size/color selectors with v-model, and quantity controls. Add 'Add to Cart' functionality with Vue methods."
+    },
+    {
+      "id": "vue-shopping-cart",
+      "title": "Carrinho de Compras Vue",
+      "description": "Gerenciamento do carrinho em Vue.js",
+      "content": "Create a ShoppingCart Vue component using Tailwind CSS. Use v-for for cart items with quantity controls. Implement item total calculation with computed properties. Each cart item with remove button and quantity input with v-model. Show cart total with 'text-xl font-bold text-green-600'. Include 'Checkout' button with Vue Router navigation."
+    },
+    {
+      "id": "vue-checkout-form",
+      "title": "Formulário de Checkout Vue",
+      "description": "Finalização de compra em Vue.js",
+      "content": "Build a CheckoutForm Vue component with Tailwind CSS. Use v-model for form inputs and Vue data. Implement form validation with computed properties. Create 'grid grid-cols-1 lg:grid-cols-2 gap-8' layout for shipping and payment. Include order summary with v-for items. Add form submission with loading states and error handling."
+    },
+    {
+      "id": "vue-product-filters",
+      "title": "Filtros de Produto Vue",
+      "description": "Sistema de filtros interativos",
+      "content": "Create a ProductFilters Vue component using Tailwind CSS. Use v-model for filter selections. Implement category checkboxes, price range slider, and brand selectors. Add 'Clear Filters' and 'Apply Filters' buttons. Use Vue computed properties to filter products array. Include filter state management with Vue reactive data."
+    },
+    {
+      "id": "vue-search-component",
+      "title": "Componente de Busca Vue",
+      "description": "Busca de produtos com autocomplete",
+      "content": "Build a SearchComponent in Vue.js with Tailwind CSS. Implement search input with v-model and debounced search. Add search suggestions dropdown with v-show. Use Vue transitions for smooth animations. Include search results with highlighting and 'no results' state. Add recent searches functionality with localStorage."
+    },
+    {
+      "id": "vue-user-reviews",
+      "title": "Sistema de Avaliações Vue",
+      "description": "Reviews e ratings em Vue.js",
+      "content": "Create a UserReviews Vue component using Tailwind CSS. Use v-for for reviews list with star ratings. Implement review form with v-model for rating and comment. Add pagination with Vue data. Include average rating calculation with computed properties. Style review cards with 'bg-white rounded-lg shadow-md p-6' and proper spacing."
+    }
+  ]
+}

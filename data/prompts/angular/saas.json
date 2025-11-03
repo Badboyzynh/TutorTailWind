@@ -1,0 +1,48 @@
+{
+  "language": "angular",
+  "objective": "saas",
+  "prompts": [
+    {
+      "id": "angular-pricing",
+      "title": "Página de Preços Angular",
+      "description": "Tabela de preços para SaaS",
+      "content": "Create Angular pricing components using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto'. Implement pricing cards with 'bg-white rounded-lg shadow-xl border-2'. Use *ngFor for feature lists. Add popular plan highlighting with 'ring-2 ring-blue-500'. Include toggle for monthly/yearly pricing with Angular forms."
+    },
+    {
+      "id": "angular-user-dashboard",
+      "title": "Dashboard do Usuário Angular",
+      "description": "Painel principal do SaaS",
+      "content": "Build Angular user dashboard components using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-4 gap-6'. Implement sidebar navigation with routerLinkActive. Create welcome section with user data binding. Add quick stats cards and activity feed. Use Angular services for data fetching and state management."
+    },
+    {
+      "id": "angular-onboarding",
+      "title": "Fluxo de Onboarding Angular",
+      "description": "Processo de configuração inicial",
+      "content": "Create Angular onboarding components using Tailwind CSS. Implement step-by-step wizard with progress indicator. Use 'flex items-center justify-center space-x-4' for step circles. Add form validation with Angular reactive forms. Implement smooth transitions between steps. Include skip options and progress persistence."
+    },
+    {
+      "id": "angular-account-settings",
+      "title": "Configurações da Conta Angular",
+      "description": "Gerenciamento de conta e preferências",
+      "content": "Build Angular account settings components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement tabbed interface with Angular routing. Create reactive forms for profile updates. Add file upload component for avatars. Include notification preferences with toggle switches."
+    },
+    {
+      "id": "angular-features-showcase",
+      "title": "Demonstração de Recursos Angular",
+      "description": "Showcase das funcionalidades",
+      "content": "Create Angular feature showcase components using Tailwind CSS. Use 'space-y-16' for feature sections. Implement alternating layouts with 'lg:flex-row-reverse'. Add interactive demos with Angular directives. Include feature screenshots and videos. Create call-to-action sections for each feature."
+    },
+    {
+      "id": "angular-billing",
+      "title": "Sistema de Cobrança Angular",
+      "description": "Gerenciamento de assinaturas",
+      "content": "Build Angular billing components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement subscription management with Angular forms. Add billing history table with *ngFor. Create payment method management. Include upgrade/downgrade flows with confirmation dialogs."
+    },
+    {
+      "id": "angular-admin-panel",
+      "title": "Painel Administrativo Angular",
+      "description": "Interface para administradores",
+      "content": "Create Angular admin panel components using Tailwind CSS. Use 'flex h-screen bg-gray-100' layout. Implement admin navigation with role-based access. Build user management tables with sorting and filtering. Add analytics dashboard with chart components. Include system settings and audit logs."
+    }
+  ]
+}

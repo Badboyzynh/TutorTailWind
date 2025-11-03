@@ -1,0 +1,60 @@
+{
+  "prompts": [
+    {
+      "id": "setup-react",
+      "language": "react",
+      "objective": "landing-page",
+      "title": "Setup Inicial React + Tailwind",
+      "description": "Prompt para configurar projeto React com Tailwind CSS",
+      "content": "Create a React project using Create React App or Vite. Install Tailwind CSS following the official documentation. Configure the tailwind.config.js file with the project brand colors. Create an organized folder structure with components, pages and utils. Implement a responsive base layout using Tailwind Flexbox."
+    },
+    {
+      "id": "hero-section",
+      "language": "react",
+      "objective": "landing-page",
+      "title": "Seção Hero Responsiva",
+      "description": "Componente hero para landing page",
+      "content": "Create a Hero component in React using Tailwind CSS. Use classes like 'min-h-screen', 'bg-gradient-to-r', 'flex items-center justify-center'. Implement responsive text with 'text-4xl md:text-6xl', buttons with hover effects using 'hover:scale-105', and mobile-first layout. Add smooth animations with 'transition-all duration-300'."
+    },
+    {
+      "id": "navigation-menu",
+      "language": "react",
+      "objective": "landing-page",
+      "title": "Menu de Navegação Responsivo",
+      "description": "Componente de navegação para landing page",
+      "content": "Create a responsive Navigation component using Tailwind CSS. Implement a mobile hamburger menu with 'md:hidden' and desktop horizontal menu. Use 'fixed top-0' for sticky positioning. Add smooth transitions with 'transition-all duration-300' and hover effects on menu items."
+    },
+    {
+      "id": "features-section",
+      "language": "react",
+      "objective": "landing-page",
+      "title": "Seção de Recursos (Features)",
+      "description": "Componente para destacar recursos do produto",
+      "content": "Build a Features section component with Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-3 gap-8' for responsive layout. Each feature card should have icons, titles, and descriptions. Implement hover animations with 'hover:scale-105 transition-transform duration-300'."
+    },
+    {
+      "id": "contact-form",
+      "language": "react",
+      "objective": "landing-page",
+      "title": "Formulário de Contato",
+      "description": "Componente de formulário para captação de leads",
+      "content": "Create a Contact form component using Tailwind CSS and form handling. Use 'space-y-4' for form spacing, 'border border-gray-300 rounded-lg' for inputs. Implement form validation with error states using 'border-red-500' and success states with 'border-green-500'."
+    },
+    {
+      "id": "footer-component",
+      "language": "react",
+      "objective": "landing-page",
+      "title": "Componente Footer",
+      "description": "Rodapé da landing page com links e informações",
+      "content": "Build a Footer component with Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-4 gap-8' for layout. Include social media links, navigation links, and company information. Use 'border-t border-gray-200' for separation and proper spacing."
+    },
+    {
+      "id": "cta-section",
+      "language": "react",
+      "objective": "landing-page",
+      "title": "Seção Call-to-Action (CTA)",
+      "description": "Componente para converter visitantes em clientes",
+      "content": "Create a compelling CTA section using Tailwind CSS. Use 'bg-gradient-to-r from-blue-600 to-purple-600' for background. Implement large text with 'text-4xl md:text-6xl font-bold', and prominent buttons with 'bg-white text-blue-600 hover:bg-gray-100 transition-colors duration-300'."
+    }
+  ]
+}

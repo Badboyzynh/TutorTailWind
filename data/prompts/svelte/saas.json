@@ -1,0 +1,48 @@
+{
+  "language": "svelte",
+  "objective": "saas",
+  "prompts": [
+    {
+      "id": "svelte-pricing",
+      "title": "Página de Preços Svelte",
+      "description": "Tabela de preços para SaaS",
+      "content": "Create Pricing Svelte components using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto'. Implement pricing cards with 'bg-white rounded-lg shadow-xl border-2'. Use {#each} for feature lists. Add popular plan highlighting with reactive state. Include toggle for monthly/yearly pricing."
+    },
+    {
+      "id": "svelte-user-dashboard",
+      "title": "Dashboard do Usuário Svelte",
+      "description": "Painel principal do SaaS",
+      "content": "Build UserDashboard Svelte components using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-4 gap-6'. Implement sidebar navigation with reactive active state. Create welcome section with user data binding. Add quick stats and activity feed. Use Svelte stores for state management."
+    },
+    {
+      "id": "svelte-onboarding",
+      "title": "Fluxo de Onboarding Svelte",
+      "description": "Processo de configuração inicial",
+      "content": "Create Onboarding Svelte components using Tailwind CSS. Implement step indicator with reactive progress state. Use {#each} for step iteration. Add form validation with reactive statements. Implement smooth transitions between steps. Include progress persistence with localStorage."
+    },
+    {
+      "id": "svelte-account-settings",
+      "title": "Configurações da Conta Svelte",
+      "description": "Gerenciamento de conta e preferências",
+      "content": "Build AccountSettings Svelte components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement tabbed interface with reactive active tab. Create reactive forms with bind:value. Add file upload component for avatars. Include notification preferences with toggle switches."
+    },
+    {
+      "id": "svelte-features-showcase",
+      "title": "Demonstração de Recursos Svelte",
+      "description": "Showcase das funcionalidades",
+      "content": "Create FeaturesShowcase Svelte components using Tailwind CSS. Use {#each} for feature iteration. Implement alternating layouts with reactive layout state. Add interactive demos with Svelte event handlers. Include feature screenshots and videos. Create call-to-action sections."
+    },
+    {
+      "id": "svelte-billing",
+      "title": "Sistema de Cobrança Svelte",
+      "description": "Gerenciamento de assinaturas",
+      "content": "Build Billing Svelte components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement subscription management with reactive forms. Add billing history with {#each} iteration. Create payment method management. Include upgrade flows with confirmation dialogs."
+    },
+    {
+      "id": "svelte-admin-panel",
+      "title": "Painel Administrativo Svelte",
+      "description": "Interface para administradores",
+      "content": "Create AdminPanel Svelte components using Tailwind CSS. Use 'flex h-screen bg-gray-100' layout. Implement admin navigation with role-based access. Build user management tables with sorting and filtering. Add analytics dashboard with chart components. Include system settings and audit logs."
+    }
+  ]
+}

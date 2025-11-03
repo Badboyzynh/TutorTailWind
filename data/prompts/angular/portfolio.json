@@ -1,0 +1,48 @@
+{
+  "language": "angular",
+  "objective": "portfolio",
+  "prompts": [
+    {
+      "id": "angular-portfolio-hero",
+      "title": "Seção Hero do Portfolio Angular",
+      "description": "Apresentação inicial em Angular",
+      "content": "Create a PortfolioHero Angular component using Tailwind CSS. Use 'min-h-screen flex items-center justify-center bg-gradient-to-br from-green-900 via-blue-900 to-purple-900'. Implement animated text with Angular animations. Include profile image with proper alt text. Add call-to-action buttons with Angular event emitters."
+    },
+    {
+      "id": "angular-portfolio-projects",
+      "title": "Grid de Projetos Angular",
+      "description": "Exibição de trabalhos em Angular",
+      "content": "Build a PortfolioProjects Angular component using Tailwind CSS. Use *ngFor for project iteration with trackBy. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'. Add project filtering with Angular reactive forms. Include project overlays with Angular animations."
+    },
+    {
+      "id": "angular-project-details",
+      "title": "Detalhes do Projeto Angular",
+      "description": "Página completa de projeto",
+      "content": "Create a ProjectDetails Angular component using Tailwind CSS. Use ActivatedRoute for project params. Implement 'max-w-6xl mx-auto space-y-8' layout. Add project gallery with Angular image directives. Include tech stack badges and live demo links."
+    },
+    {
+      "id": "angular-skills-section",
+      "title": "Seção de Habilidades Angular",
+      "description": "Demonstração de skills em Angular",
+      "content": "Build a SkillsSection Angular component using Tailwind CSS. Use 'grid grid-cols-2 md:grid-cols-4 gap-6' for skill cards. Implement progress bars with Angular animations. Add skill icons with proper SVG handling. Include animated progress bars with Angular directives."
+    },
+    {
+      "id": "angular-about-section",
+      "title": "Seção Sobre Angular",
+      "description": "Informações pessoais em Angular",
+      "content": "Create an AboutSection Angular component using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12 items-center'. Implement timeline with *ngFor and Angular pipes. Add smooth scroll animations with Angular intersection observer. Include profile image with Angular lazy loading."
+    },
+    {
+      "id": "angular-contact-section",
+      "title": "Seção de Contato Angular",
+      "description": "Formulário de contato em Angular",
+      "content": "Build a ContactSection Angular component using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12'. Implement contact form with reactive forms. Add form submission with Angular HttpClient. Include social links and contact information."
+    },
+    {
+      "id": "angular-portfolio-navigation",
+      "title": "Navegação do Portfolio Angular",
+      "description": "Menu responsivo em Angular",
+      "content": "Create a PortfolioNavigation Angular component using Tailwind CSS. Use 'fixed top-0 w-full bg-white/90 backdrop-blur-sm'. Implement mobile menu with *ngIf directives. Add smooth scroll to sections with Angular ViewportScroller. Include active section highlighting with Angular router events."
+    }
+  ]
+}

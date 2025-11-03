@@ -1,0 +1,48 @@
+{
+  "language": "angular",
+  "objective": "blog",
+  "prompts": [
+    {
+      "id": "angular-blog-layout",
+      "title": "Layout de Blog Angular",
+      "description": "Estrutura base para blog em Angular",
+      "content": "Create a BlogLayout Angular component using Tailwind CSS. Use 'min-h-screen bg-gray-50' for background. Structure with header, main, and footer using Angular components. Implement responsive navigation with Angular RouterLink. Add proper meta tags with Angular Meta service for SEO."
+    },
+    {
+      "id": "angular-blog-post-card",
+      "title": "Card de Post Angular",
+      "description": "Preview de artigos em Angular",
+      "content": "Build a BlogPostCard Angular component using Tailwind CSS. Use *ngFor for post iteration with trackBy. Implement 'bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl' styling. Include featured image with Angular lazy loading. Add post metadata with Angular date pipes."
+    },
+    {
+      "id": "angular-blog-post-page",
+      "title": "Página de Post Completo Angular",
+      "description": "Layout completo de artigo",
+      "content": "Create a BlogPostPage Angular component using Tailwind CSS. Use ActivatedRoute for dynamic routing. Implement 'max-w-4xl mx-auto px-4 py-8' content width. Add table of contents with Angular scroll spy. Include social sharing and related posts with Angular services."
+    },
+    {
+      "id": "angular-blog-sidebar",
+      "title": "Sidebar do Blog Angular",
+      "description": "Barra lateral com widgets",
+      "content": "Build a BlogSidebar Angular component using Tailwind CSS. Use *ngFor for recent posts and categories. Implement newsletter signup with reactive forms. Add search functionality with Angular forms. Include tag cloud with proper Angular directives."
+    },
+    {
+      "id": "angular-blog-categories",
+      "title": "Página de Categorias Angular",
+      "description": "Listagem por categoria",
+      "content": "Create a BlogCategories Angular component using Tailwind CSS. Use *ngFor for category iteration. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for category cards. Add category post count with Angular pipes. Include breadcrumb navigation with Angular Router."
+    },
+    {
+      "id": "angular-blog-search",
+      "title": "Página de Busca Angular",
+      "description": "Interface de busca de conteúdo",
+      "content": "Build a BlogSearch Angular component using Tailwind CSS. Use reactive forms for search input. Implement debounced search with RxJS. Add search results with *ngFor iteration. Include pagination component and 'no results' state."
+    },
+    {
+      "id": "angular-blog-author",
+      "title": "Página do Autor Angular",
+      "description": "Perfil de autor do blog",
+      "content": "Create a BlogAuthor Angular component using Tailwind CSS. Use ActivatedRoute for author params. Implement author profile with Angular async pipes. Use *ngFor for author posts list. Add author stats with Angular computed properties."
+    }
+  ]
+}

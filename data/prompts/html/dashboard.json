@@ -1,0 +1,48 @@
+{
+  "language": "html",
+  "objective": "dashboard",
+  "prompts": [
+    {
+      "id": "html-dashboard-layout",
+      "title": "Layout de Dashboard HTML",
+      "description": "Estrutura base para painel administrativo",
+      "content": "Create a dashboard layout using HTML5 semantic elements and Tailwind CSS. Use 'flex h-screen' for main container with sidebar and main content. Implement responsive sidebar with 'w-64 bg-gray-800 text-white fixed left-0'. Add header with user menu and notifications. Use proper semantic HTML with nav, main, and aside elements."
+    },
+    {
+      "id": "html-stats-cards",
+      "title": "Cards de Estatísticas HTML",
+      "description": "Componentes para métricas do dashboard",
+      "content": "Build stats cards using HTML and Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6' for responsive grid. Each card with 'bg-white rounded-lg shadow-md p-6'. Include chart icons with proper alt text. Add trend indicators with color coding and proper semantic markup."
+    },
+    {
+      "id": "html-data-table",
+      "title": "Tabela de Dados HTML",
+      "description": "Componente de tabela com funcionalidades",
+      "content": "Create a data table using HTML table elements and Tailwind CSS. Use 'overflow-x-auto' for responsiveness. Implement proper table structure with thead, tbody, and tfoot. Add sorting functionality with buttons and proper ARIA attributes. Include pagination with numbered links."
+    },
+    {
+      "id": "html-charts",
+      "title": "Gráficos e Visualizações HTML",
+      "description": "Componentes de gráficos para dashboard",
+      "content": "Build chart containers using HTML and Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-6' for layout. Implement chart areas with 'bg-white rounded-lg shadow-md p-6'. Add chart legends and data labels with proper semantic structure. Include responsive chart containers."
+    },
+    {
+      "id": "html-user-management",
+      "title": "Gerenciamento de Usuários HTML",
+      "description": "CRUD de usuários em HTML",
+      "content": "Create user management interface using HTML form elements and Tailwind CSS. Use proper table structure for user list. Implement user form with input types and validation. Add action buttons with proper button elements. Include search form and filter options with select elements."
+    },
+    {
+      "id": "html-notifications",
+      "title": "Sistema de Notificações HTML",
+      "description": "Painel de alertas e notificações",
+      "content": "Build notifications panel using HTML and Tailwind CSS. Use 'space-y-3' for notification list. Implement different notification types with color-coded borders. Add dismiss buttons with proper onclick handlers. Include notification timestamps and proper heading hierarchy."
+    },
+    {
+      "id": "html-settings",
+      "title": "Página de Configurações HTML",
+      "description": "Interface de configurações do sistema",
+      "content": "Create settings page using HTML form elements and Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement form sections with proper fieldset and legend elements. Add input types for different settings. Include form submission with proper action and method attributes."
+    }
+  ]
+}

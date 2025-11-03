@@ -1,0 +1,48 @@
+{
+  "language": "nextjs",
+  "objective": "mobile",
+  "prompts": [
+    {
+      "id": "nextjs-mobile-setup",
+      "title": "Setup Mobile Next.js",
+      "description": "Configuração para desenvolvimento mobile",
+      "content": "Create a Next.js project optimized for mobile with PWA support. Install Tailwind CSS with mobile-specific configurations. Configure proper viewport meta tags and mobile breakpoints. Set up service worker for offline functionality. Implement proper mobile layout patterns and touch interactions."
+    },
+    {
+      "id": "nextjs-mobile-navigation",
+      "title": "Navegação Mobile Next.js",
+      "description": "Sistema de navegação para mobile",
+      "content": "Implement mobile navigation using Next.js Link with proper mobile UX. Use bottom navigation tabs with Next.js router state. Add swipe gestures with React useEffect. Implement proper back button handling and navigation transitions. Include mobile-specific navigation patterns and deep linking."
+    },
+    {
+      "id": "nextjs-mobile-ui-components",
+      "title": "Componentes UI Mobile Next.js",
+      "description": "Componentes otimizados para mobile",
+      "content": "Create mobile UI components using Next.js and Tailwind CSS. Build touch-friendly buttons and inputs with proper sizing. Implement swipeable carousels with React state. Add pull-to-refresh functionality with React hooks. Include proper haptic feedback and mobile interactions."
+    },
+    {
+      "id": "nextjs-mobile-forms",
+      "title": "Formulários Mobile Next.js",
+      "description": "Formulários otimizados para dispositivos móveis",
+      "content": "Build mobile forms using React Hook Form optimized for touch. Implement keyboard-aware scrolling with React useEffect. Add proper input types for mobile keyboards. Include form validation with real-time feedback. Add proper mobile form patterns and accessibility."
+    },
+    {
+      "id": "nextjs-mobile-api-integration",
+      "title": "Integração com API Mobile",
+      "description": "Consumo de APIs em ambiente mobile",
+      "content": "Implement API integration using SWR or React Query with mobile optimizations. Add offline support with service workers. Implement proper loading states and error handling for mobile networks. Use React Context for API state management and caching."
+    },
+    {
+      "id": "nextjs-mobile-storage",
+      "title": "Armazenamento Local Mobile",
+      "description": "Persistência de dados em dispositivos móveis",
+      "content": "Implement local storage using React hooks with localStorage API. Add data synchronization with remote APIs using React useEffect. Implement offline queue with React state. Include proper data migration and backup strategies for mobile apps."
+    },
+    {
+      "id": "nextjs-mobile-deployment",
+      "title": "Build e Deployment Mobile",
+      "description": "Preparação para publicação mobile",
+      "content": "Configure Next.js project for mobile deployment with PWA support. Set up proper app icons and splash screens. Implement proper mobile app manifest. Add push notifications and deep linking. Configure proper mobile security and service worker caching."
+    }
+  ]
+}

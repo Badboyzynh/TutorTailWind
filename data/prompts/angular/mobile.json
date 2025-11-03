@@ -1,0 +1,48 @@
+{
+  "language": "angular",
+  "objective": "mobile",
+  "prompts": [
+    {
+      "id": "angular-mobile-setup",
+      "title": "Setup Mobile Angular",
+      "description": "Configuração para desenvolvimento mobile",
+      "content": "Create an Angular project optimized for mobile using Ionic Framework or Angular Mobile Toolkit. Install Tailwind CSS with mobile-specific configurations. Configure proper viewport meta tags and mobile breakpoints. Set up touch gestures and mobile-specific Angular directives."
+    },
+    {
+      "id": "angular-mobile-navigation",
+      "title": "Navegação Mobile Angular",
+      "description": "Sistema de navegação para mobile",
+      "content": "Implement mobile navigation using Angular Router with Ionic components. Use ion-tabs for bottom navigation and ion-menu for side menus. Add proper mobile transitions and gestures. Implement back button handling and navigation guards for mobile UX."
+    },
+    {
+      "id": "angular-mobile-ui-components",
+      "title": "Componentes UI Mobile Angular",
+      "description": "Componentes otimizados para mobile",
+      "content": "Create mobile UI components using Angular and Tailwind CSS. Build touch-friendly buttons and inputs with proper sizing. Implement swipe gestures with Angular HammerJS. Add mobile-specific components like pull-to-refresh and infinite scroll. Include proper haptic feedback."
+    },
+    {
+      "id": "angular-mobile-forms",
+      "title": "Formulários Mobile Angular",
+      "description": "Formulários otimizados para dispositivos móveis",
+      "content": "Build mobile forms using Angular reactive forms optimized for touch. Implement keyboard-aware scrolling with Ionic Keyboard. Add proper input types for mobile keyboards. Include form validation with real-time feedback. Add proper mobile form patterns and accessibility."
+    },
+    {
+      "id": "angular-mobile-api-integration",
+      "title": "Integração com API Mobile",
+      "description": "Consumo de APIs em ambiente mobile",
+      "content": "Implement API integration using Angular HttpClient with mobile optimizations. Add offline support with Angular PWA. Implement proper loading states and error handling for mobile networks. Use Angular interceptors for authentication and caching."
+    },
+    {
+      "id": "angular-mobile-storage",
+      "title": "Armazenamento Local Mobile",
+      "description": "Persistência de dados em dispositivos móveis",
+      "content": "Implement local storage using Ionic Storage or Angular localStorage. Add data synchronization with remote APIs. Implement offline queue for actions. Include proper data migration and backup strategies for mobile apps."
+    },
+    {
+      "id": "angular-mobile-deployment",
+      "title": "Build e Deployment Mobile",
+      "description": "Preparação para publicação mobile",
+      "content": "Configure Angular project for mobile deployment with Cordova or Capacitor. Set up proper app icons and splash screens. Implement proper mobile app configuration. Add push notifications and deep linking. Configure proper mobile security and code signing."
+    }
+  ]
+}

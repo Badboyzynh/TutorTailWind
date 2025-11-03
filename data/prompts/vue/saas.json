@@ -1,0 +1,48 @@
+{
+  "language": "vue",
+  "objective": "saas",
+  "prompts": [
+    {
+      "id": "vue-pricing",
+      "title": "Página de Preços Vue",
+      "description": "Tabela de preços para SaaS",
+      "content": "Create Vue pricing components using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto'. Implement pricing cards with 'bg-white rounded-lg shadow-xl border-2'. Use v-for for feature lists. Add popular plan highlighting with Vue reactive state. Include toggle for monthly/yearly pricing."
+    },
+    {
+      "id": "vue-user-dashboard",
+      "title": "Dashboard do Usuário Vue",
+      "description": "Painel principal do SaaS",
+      "content": "Build Vue user dashboard components using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-4 gap-6'. Implement sidebar navigation with Vue Router router-link. Add welcome section with user data binding. Include quick stats and activity feed with Vue reactive data."
+    },
+    {
+      "id": "vue-onboarding",
+      "title": "Fluxo de Onboarding Vue",
+      "description": "Processo de configuração inicial",
+      "content": "Create Vue onboarding components using Tailwind CSS. Implement step indicator with reactive progress state. Use v-for for step iteration. Add form validation with Vue reactive properties. Implement smooth transitions and progress persistence with Vue localStorage."
+    },
+    {
+      "id": "vue-account-settings",
+      "title": "Configurações da Conta Vue",
+      "description": "Gerenciamento de conta e preferências",
+      "content": "Build Vue account settings components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement tabbed interface with Vue reactive active tab. Create reactive forms with v-model. Add file upload component with Vue refs. Include notification preferences."
+    },
+    {
+      "id": "vue-features-showcase",
+      "title": "Demonstração de Recursos Vue",
+      "description": "Showcase das funcionalidades",
+      "content": "Create Vue features showcase components using Tailwind CSS. Use v-for for feature iteration. Implement alternating layouts with Vue computed properties. Add interactive demos with Vue event handlers. Include feature screenshots and videos with proper lazy loading."
+    },
+    {
+      "id": "vue-billing",
+      "title": "Sistema de Cobrança Vue",
+      "description": "Gerenciamento de assinaturas",
+      "content": "Build Vue billing components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement subscription management with Vue reactive forms. Add billing history with v-for iteration. Create payment method management and upgrade flows."
+    },
+    {
+      "id": "vue-admin-panel",
+      "title": "Painel Administrativo Vue",
+      "description": "Interface para administradores",
+      "content": "Create Vue admin panel components using Tailwind CSS. Use 'flex h-screen bg-gray-100' layout. Implement admin navigation with role-based access control. Build user management tables with sorting and filtering. Add analytics dashboard with chart components."
+    }
+  ]
+}

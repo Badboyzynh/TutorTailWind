@@ -1,0 +1,48 @@
+{
+  "language": "svelte",
+  "objective": "portfolio",
+  "prompts": [
+    {
+      "id": "svelte-portfolio-hero",
+      "title": "Seção Hero do Portfolio Svelte",
+      "description": "Apresentação inicial em Svelte",
+      "content": "Create a PortfolioHero Svelte component using Tailwind CSS. Use 'min-h-screen flex items-center justify-center bg-gradient-to-br from-green-900 via-blue-900 to-purple-900'. Implement animated text with Svelte transitions. Include profile image with 'rounded-full border-4 border-white shadow-2xl'. Add call-to-action buttons with event handlers."
+    },
+    {
+      "id": "svelte-portfolio-projects",
+      "title": "Grid de Projetos Svelte",
+      "description": "Exibição de trabalhos em Svelte",
+      "content": "Build a PortfolioProjects Svelte component using Tailwind CSS. Use {#each} blocks for project iteration with {#key} expressions. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'. Add project overlay with {#if} blocks for details on hover. Include tech stack badges with {#each} iteration."
+    },
+    {
+      "id": "svelte-project-details",
+      "title": "Detalhes do Projeto Svelte",
+      "description": "Página completa de projeto",
+      "content": "Create a ProjectDetails Svelte component using Tailwind CSS. Use SvelteKit params for project ID. Implement 'max-w-6xl mx-auto space-y-8' layout. Include project hero and tech stack with {#each} blocks. Add live demo and GitHub links. Include smooth page transitions."
+    },
+    {
+      "id": "svelte-skills-section",
+      "title": "Seção de Habilidades Svelte",
+      "description": "Demonstração de skills em Svelte",
+      "content": "Build a SkillsSection Svelte component using Tailwind CSS. Use 'grid grid-cols-2 md:grid-cols-4 gap-6' for skill cards. Implement progress bars with reactive width calculations. Add animated progress bars with Svelte transitions. Include skill icons and hover effects."
+    },
+    {
+      "id": "svelte-about-section",
+      "title": "Seção Sobre Svelte",
+      "description": "Informações pessoais em Svelte",
+      "content": "Create an AboutSection Svelte component using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12 items-center'. Implement timeline with {#each} for career milestones. Add smooth scroll animations with Svelte intersection observer. Include reactive data for dynamic content."
+    },
+    {
+      "id": "svelte-contact-section",
+      "title": "Seção de Contato Svelte",
+      "description": "Formulário de contato em Svelte",
+      "content": "Build a ContactSection Svelte component using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12'. Implement contact form with bind:value and reactive validation. Include social links with {#each} iteration. Add form submission with fetch API and loading states."
+    },
+    {
+      "id": "svelte-portfolio-navigation",
+      "title": "Navegação do Portfolio Svelte",
+      "description": "Menu responsivo em Svelte",
+      "content": "Create a PortfolioNavigation Svelte component using Tailwind CSS. Use 'fixed top-0 w-full bg-white/90 backdrop-blur-sm'. Implement mobile menu with reactive toggle state. Add smooth scroll to sections with event handlers. Include active section highlighting with reactive calculations."
+    }
+  ]
+}

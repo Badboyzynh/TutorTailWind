@@ -1,0 +1,48 @@
+{
+  "language": "react",
+  "objective": "portfolio",
+  "prompts": [
+    {
+      "id": "portfolio-hero",
+      "title": "Seção Hero do Portfolio",
+      "description": "Apresentação inicial do portfólio",
+      "content": "Create a PortfolioHero component using Tailwind CSS. Use 'min-h-screen flex items-center justify-center bg-gradient-to-br from-blue-900 via-purple-900 to-indigo-900'. Include animated text with 'animate-pulse' or 'animate-bounce', profile image with 'rounded-full border-4 border-white shadow-2xl', and call-to-action buttons with 'bg-white text-blue-900 hover:bg-gray-100 transition-colors duration-300'."
+    },
+    {
+      "id": "portfolio-projects",
+      "title": "Grid de Projetos",
+      "description": "Exibição dos trabalhos realizados",
+      "content": "Build a PortfolioProjects component with Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'. Each project card with 'bg-white rounded-xl shadow-lg hover:shadow-2xl transform hover:-translate-y-2 transition-all duration-300 overflow-hidden'. Include project image, title overlay with 'absolute inset-0 bg-black bg-opacity-50 opacity-0 hover:opacity-100', and tech stack badges."
+    },
+    {
+      "id": "project-details",
+      "title": "Página de Detalhes do Projeto",
+      "description": "Informações completas sobre um projeto",
+      "content": "Create a ProjectDetails component using Tailwind CSS. Use 'max-w-6xl mx-auto space-y-8'. Hero section with project title 'text-4xl font-bold', description, and main image. Tech stack with 'flex flex-wrap gap-2', each tech with 'bg-blue-100 text-blue-800 px-3 py-1 rounded-full'. Include live demo and GitHub links with 'bg-blue-600 hover:bg-blue-700'."
+    },
+    {
+      "id": "skills-section",
+      "title": "Seção de Habilidades",
+      "description": "Demonstração de competências técnicas",
+      "content": "Build a SkillsSection component with Tailwind CSS. Use 'grid grid-cols-2 md:grid-cols-4 gap-6'. Each skill card with 'text-center p-6 bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow'. Include skill icon with 'text-4xl text-blue-600 mb-4', skill name 'font-semibold', and progress bar with 'w-full bg-gray-200 rounded-full h-2' and colored progress indicator."
+    },
+    {
+      "id": "about-section",
+      "title": "Seção Sobre Mim",
+      "description": "Informações pessoais e profissionais",
+      "content": "Create an AboutSection component using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12 items-center'. Left side with profile image 'rounded-lg shadow-2xl', right side with bio text, experience highlights, and personal interests. Include timeline of career milestones with 'space-y-4' and 'border-l-4 border-blue-500 pl-4'."
+    },
+    {
+      "id": "contact-section",
+      "title": "Seção de Contato",
+      "description": "Formulário e informações de contato",
+      "content": "Build a ContactSection component with Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12'. Left side with contact form using 'space-y-4', inputs with 'border border-gray-300 rounded-lg px-4 py-3 focus:ring-2 focus:ring-blue-500'. Right side with contact info, social links, and location. Include 'Send Message' button with 'bg-blue-600 hover:bg-blue-700 w-full'."
+    },
+    {
+      "id": "portfolio-navigation",
+      "title": "Navegação do Portfolio",
+      "description": "Menu de navegação responsivo",
+      "content": "Create a PortfolioNavigation component using Tailwind CSS. Use 'fixed top-0 w-full bg-white/90 backdrop-blur-sm shadow-sm z-50'. Desktop menu with 'hidden md:flex md:items-center md:justify-between'. Mobile menu with hamburger button and slide-down animation. Include smooth scroll to sections and active link highlighting with 'text-blue-600 border-b-2 border-blue-600'."
+    }
+  ]
+}

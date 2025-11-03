@@ -1,0 +1,48 @@
+{
+  "language": "react",
+  "objective": "ecommerce",
+  "prompts": [
+    {
+      "id": "product-catalog",
+      "title": "Catálogo de Produtos",
+      "description": "Componente para exibir lista de produtos",
+      "content": "Create a ProductCatalog component in React using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for responsive layout. Each product card should have 'bg-white rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300'. Include product image with 'aspect-square object-cover', title, price with 'text-green-600 font-bold', and 'Add to Cart' button."
+    },
+    {
+      "id": "product-details",
+      "title": "Página de Detalhes do Produto",
+      "description": "Componente para mostrar informações completas do produto",
+      "content": "Build a ProductDetails component with Tailwind CSS. Use 'max-w-4xl mx-auto' for container. Create image gallery with 'grid grid-cols-1 md:grid-cols-2 gap-8'. Product info section with title 'text-3xl font-bold', price 'text-2xl text-green-600', description, and size/color selectors. Include 'Add to Cart' button with 'bg-blue-600 hover:bg-blue-700'."
+    },
+    {
+      "id": "shopping-cart",
+      "title": "Carrinho de Compras",
+      "description": "Componente para gerenciar itens do carrinho",
+      "content": "Create a ShoppingCart component using Tailwind CSS. Use 'space-y-4' for cart items. Each item should have product image 'w-16 h-16 object-cover', name, price, quantity controls with 'flex items-center space-x-2', and remove button. Show total price with 'text-xl font-bold text-green-600' and 'Checkout' button with 'bg-green-600 hover:bg-green-700'."
+    },
+    {
+      "id": "checkout-form",
+      "title": "Formulário de Checkout",
+      "description": "Formulário para finalizar compra",
+      "content": "Build a CheckoutForm component with Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-8' for layout. Left side: shipping form with 'space-y-4', inputs with 'border border-gray-300 rounded-lg px-4 py-2'. Right side: order summary with item list and total. Include payment method selector and 'Place Order' button with 'bg-blue-600 hover:bg-blue-700 w-full'."
+    },
+    {
+      "id": "product-filters",
+      "title": "Filtros de Produto",
+      "description": "Componente para filtrar produtos por categoria, preço, etc",
+      "content": "Create a ProductFilters component using Tailwind CSS. Use 'space-y-4' for filter sections. Category checkboxes with 'flex items-center space-x-2', price range slider with 'w-full', and brand selector. Include 'Clear Filters' button with 'text-blue-600 hover:text-blue-800' and 'Apply Filters' button with 'bg-blue-600 hover:bg-blue-700'."
+    },
+    {
+      "id": "search-bar",
+      "title": "Barra de Pesquisa",
+      "description": "Componente de busca de produtos",
+      "content": "Build a SearchBar component with Tailwind CSS. Use 'relative' container. Input with 'w-full pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500'. Search icon positioned absolutely with 'absolute left-3 top-2.5 text-gray-400'. Include search suggestions dropdown with 'absolute top-full left-0 right-0 bg-white border border-gray-300 rounded-b-lg shadow-lg'."
+    },
+    {
+      "id": "user-reviews",
+      "title": "Sistema de Avaliações",
+      "description": "Componente para mostrar avaliações de usuários",
+      "content": "Create a UserReviews component using Tailwind CSS. Use 'space-y-4' for reviews list. Each review with user avatar 'w-10 h-10 rounded-full', name, rating stars with 'flex space-x-1', and review text. Include 'Write Review' button with 'bg-blue-600 hover:bg-blue-700' and pagination with 'flex justify-center space-x-2'."
+    }
+  ]
+}

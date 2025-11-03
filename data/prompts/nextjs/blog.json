@@ -1,0 +1,48 @@
+{
+  "language": "nextjs",
+  "objective": "blog",
+  "prompts": [
+    {
+      "id": "nextjs-blog-layout",
+      "title": "Layout de Blog Next.js",
+      "description": "Estrutura base para blog em Next.js",
+      "content": "Create a BlogLayout Next.js component using Tailwind CSS. Use 'min-h-screen bg-gray-50' for background. Structure with header, main, and footer using Next.js layout system. Implement responsive navigation with Next.js Link components. Add proper meta tags with Next.js Head component for SEO optimization."
+    },
+    {
+      "id": "nextjs-blog-post-card",
+      "title": "Card de Post Next.js",
+      "description": "Preview de artigos em Next.js",
+      "content": "Build a BlogPostCard Next.js component using Tailwind CSS. Use Next.js Link for navigation. Implement 'bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl' styling. Include Next.js Image for optimized featured images. Add post metadata with proper date formatting and reading time calculation."
+    },
+    {
+      "id": "nextjs-blog-post-page",
+      "title": "Página de Post Completo Next.js",
+      "description": "Layout completo de artigo",
+      "content": "Create a BlogPostPage Next.js page using Tailwind CSS. Use getStaticPaths and getStaticProps for static generation. Implement 'max-w-4xl mx-auto px-4 py-8' content width. Add table of contents with scroll spy functionality. Include social sharing and related posts with Next.js Link."
+    },
+    {
+      "id": "nextjs-blog-sidebar",
+      "title": "Sidebar do Blog Next.js",
+      "description": "Barra lateral com widgets",
+      "content": "Build a BlogSidebar Next.js component using Tailwind CSS. Use getStaticProps for widget data. Implement newsletter signup with API route integration. Add recent posts with Next.js Image optimization. Include category links and tag cloud with proper navigation."
+    },
+    {
+      "id": "nextjs-blog-categories",
+      "title": "Página de Categorias Next.js",
+      "description": "Listagem por categoria",
+      "content": "Create a BlogCategories Next.js page using Tailwind CSS. Use getStaticPaths for category pages. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for category cards. Add category post count and description. Include breadcrumb navigation with Next.js Link components."
+    },
+    {
+      "id": "nextjs-blog-search",
+      "title": "Página de Busca Next.js",
+      "description": "Interface de busca de conteúdo",
+      "content": "Build a BlogSearch Next.js page using Tailwind CSS. Use getServerSideProps for search results. Implement search form with Next.js router for URL state. Add search results with Next.js Image and proper highlighting. Include pagination and 'no results' state with suggestions."
+    },
+    {
+      "id": "nextjs-blog-author",
+      "title": "Página do Autor Next.js",
+      "description": "Perfil de autor do blog",
+      "content": "Create a BlogAuthor Next.js page using Tailwind CSS. Use getStaticPaths for author pages. Implement author profile with Next.js Image. Use getStaticProps for author posts. Add author bio and social links. Include author stats and post listing with proper pagination."
+    }
+  ]
+}

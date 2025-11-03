@@ -1,0 +1,48 @@
+{
+  "language": "svelte",
+  "objective": "landing-page",
+  "prompts": [
+    {
+      "id": "svelte-setup",
+      "title": "Setup Inicial Svelte + Tailwind",
+      "description": "Configuração do projeto Svelte com Tailwind CSS",
+      "content": "Create a Svelte project using SvelteKit or Vite. Install Tailwind CSS following the official documentation. Configure the tailwind.config.js file with custom design tokens. Set up proper folder structure with components, stores, and routes. Implement global styles and responsive breakpoints. Add TypeScript support if using SvelteKit."
+    },
+    {
+      "id": "svelte-hero-section",
+      "title": "Seção Hero Svelte",
+      "description": "Componente hero responsivo em Svelte",
+      "content": "Create a HeroSection Svelte component using Tailwind CSS. Use reactive statements for dynamic content. Implement 'min-h-screen bg-gradient-to-r from-blue-600 to-purple-600 flex items-center justify-center'. Add smooth animations with Svelte transitions. Include call-to-action buttons with event handlers and store updates."
+    },
+    {
+      "id": "svelte-navigation",
+      "title": "Menu de Navegação Svelte",
+      "description": "Navegação responsiva em Svelte",
+      "content": "Build a Navigation Svelte component using Tailwind CSS. Use reactive variables for mobile menu state. Implement hamburger menu toggle with smooth transitions. Add active link highlighting with Svelte's $page store. Include scroll-to-section functionality and proper accessibility attributes."
+    },
+    {
+      "id": "svelte-features-grid",
+      "title": "Grid de Recursos Svelte",
+      "description": "Exibição de recursos em grid responsivo",
+      "content": "Create a FeaturesGrid Svelte component using Tailwind CSS. Use {#each} blocks for feature iteration. Implement 'grid grid-cols-1 md:grid-cols-3 gap-8' with responsive behavior. Add hover animations with Svelte transitions. Include feature icons and reactive data binding for dynamic content."
+    },
+    {
+      "id": "svelte-testimonials",
+      "title": "Seção de Depoimentos Svelte",
+      "description": "Feedback de usuários em Svelte",
+      "content": "Build a TestimonialsSection Svelte component using Tailwind CSS. Use {#each} for testimonial iteration with {#key} blocks. Implement carousel functionality with Svelte stores. Add star ratings and smooth transitions. Include customer data with reactive updates and proper TypeScript typing."
+    },
+    {
+      "id": "svelte-contact-form",
+      "title": "Formulário de Contato Svelte",
+      "description": "Formulário interativo com validação",
+      "content": "Create a ContactForm Svelte component using Tailwind CSS. Use bind:value for two-way data binding. Implement form validation with reactive statements. Add form submission with fetch API and loading states. Include success/error messages with Svelte transitions and proper form accessibility."
+    },
+    {
+      "id": "svelte-footer",
+      "title": "Componente Footer Svelte",
+      "description": "Rodapé com links e informações",
+      "content": "Build a Footer Svelte component using Tailwind CSS. Use {#each} for social links and navigation items. Implement 'grid grid-cols-1 md:grid-cols-4 gap-8' layout. Add newsletter signup with reactive form handling. Include proper semantic HTML and Svelte stores for dynamic content."
+    }
+  ]
+}

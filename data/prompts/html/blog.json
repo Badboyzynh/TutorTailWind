@@ -1,0 +1,48 @@
+{
+  "language": "html",
+  "objective": "blog",
+  "prompts": [
+    {
+      "id": "html-blog-layout",
+      "title": "Layout de Blog HTML",
+      "description": "Estrutura base para blog em HTML/CSS",
+      "content": "Create a blog layout using HTML5 semantic elements and Tailwind CSS. Use 'min-h-screen bg-gray-50' for background. Structure with header, main, and footer. Implement responsive navigation with 'flex justify-between items-center'. Add proper typography with 'font-serif' for body text and 'font-bold' for headings. Include skip links for accessibility."
+    },
+    {
+      "id": "html-blog-post-card",
+      "title": "Card de Post HTML",
+      "description": "Preview de artigos em HTML puro",
+      "content": "Build a blog post card using HTML and Tailwind CSS. Use article element with 'bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow'. Include featured image with 'aspect-video object-cover'. Add post metadata with time and author. Implement proper heading hierarchy with h2, h3 elements. Add read more link with 'text-blue-600 hover:text-blue-800'."
+    },
+    {
+      "id": "html-blog-post-page",
+      "title": "Página de Post Completo",
+      "description": "Layout completo de artigo",
+      "content": "Create a full blog post page using HTML5 and Tailwind CSS. Use 'max-w-4xl mx-auto px-4 py-8' for content width. Structure with header containing title, date, and author. Implement article content with proper heading hierarchy. Add social sharing buttons and related posts section. Include table of contents with anchor links for long articles."
+    },
+    {
+      "id": "html-blog-sidebar",
+      "title": "Sidebar do Blog HTML",
+      "description": "Barra lateral com widgets",
+      "content": "Build a blog sidebar using HTML aside element and Tailwind CSS. Use 'space-y-8' for widget spacing. Create recent posts list with proper link elements. Implement categories list with unordered lists. Add newsletter signup form with proper form elements and labels. Include search form with input and button elements."
+    },
+    {
+      "id": "html-blog-categories",
+      "title": "Página de Categorias HTML",
+      "description": "Listagem por categoria",
+      "content": "Create a blog categories page using HTML and Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for category cards. Each category with 'bg-white rounded-lg shadow-md p-6 hover:shadow-xl'. Include category name, description, and post count. Add proper heading structure and breadcrumb navigation."
+    },
+    {
+      "id": "html-blog-search",
+      "title": "Página de Busca HTML",
+      "description": "Interface de busca de conteúdo",
+      "content": "Build a blog search page using HTML form elements and Tailwind CSS. Create search form with 'max-w-2xl mx-auto mb-8'. Use proper input and button elements with labels. Display search results with article elements. Include pagination with numbered links. Add 'no results found' message with helpful suggestions."
+    },
+    {
+      "id": "html-blog-author",
+      "title": "Página do Autor HTML",
+      "description": "Perfil de autor do blog",
+      "content": "Create an author page using HTML5 and Tailwind CSS. Use 'text-center mb-8' for author profile section. Include author photo, name, bio, and social links. List author posts with article cards. Add author stats like total posts and join date. Implement proper semantic HTML with section and article elements."
+    }
+  ]
+}

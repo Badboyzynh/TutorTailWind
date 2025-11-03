@@ -1,0 +1,48 @@
+{
+  "language": "react",
+  "objective": "dashboard",
+  "prompts": [
+    {
+      "id": "dashboard-layout",
+      "title": "Layout de Dashboard",
+      "description": "Estrutura base para painel administrativo",
+      "content": "Create a DashboardLayout component using Tailwind CSS. Use 'flex h-screen' for main container. Sidebar with 'w-64 bg-gray-800 text-white fixed left-0 top-0 h-full'. Main content with 'flex-1 ml-64 bg-gray-100'. Header with 'bg-white shadow-sm border-b' and user menu. Include responsive mobile menu with 'md:hidden' and hamburger toggle."
+    },
+    {
+      "id": "stats-cards",
+      "title": "Cards de Estatísticas",
+      "description": "Componente para mostrar métricas importantes",
+      "content": "Build a StatsCards component with Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6'. Each card with 'bg-white rounded-lg shadow-md p-6 hover:shadow-lg transition-shadow'. Include icon with 'text-blue-600 text-2xl', title, value with 'text-3xl font-bold', and change indicator with 'text-green-600' or 'text-red-600'."
+    },
+    {
+      "id": "data-table",
+      "title": "Tabela de Dados",
+      "description": "Componente para exibir dados em formato tabular",
+      "content": "Create a DataTable component using Tailwind CSS. Use 'overflow-x-auto' for responsiveness. Table with 'min-w-full divide-y divide-gray-200'. Header with 'bg-gray-50' and 'px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider'. Rows with alternating colors 'bg-white' and 'bg-gray-50'. Include sorting icons and pagination."
+    },
+    {
+      "id": "charts-graphs",
+      "title": "Gráficos e Visualizações",
+      "description": "Componente para gráficos de dados",
+      "content": "Build a Charts component with Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-6' for layout. Chart containers with 'bg-white rounded-lg shadow-md p-6'. Include line charts, bar charts, and pie charts. Use consistent color scheme with 'text-blue-600', 'text-green-600', 'text-purple-600'. Add chart legends and tooltips styling."
+    },
+    {
+      "id": "user-management",
+      "title": "Gerenciamento de Usuários",
+      "description": "Interface para gerenciar usuários do sistema",
+      "content": "Create a UserManagement component using Tailwind CSS. Use 'space-y-4' for user list. Each user card with avatar 'w-12 h-12 rounded-full', name, email, role badge with 'bg-blue-100 text-blue-800 px-2 py-1 rounded-full text-xs', and action buttons. Include search bar, filters, and 'Add User' button with 'bg-blue-600 hover:bg-blue-700'."
+    },
+    {
+      "id": "notifications-panel",
+      "title": "Painel de Notificações",
+      "description": "Componente para mostrar alertas e notificações",
+      "content": "Build a NotificationsPanel component with Tailwind CSS. Use 'space-y-3' for notifications list. Each notification with colored left border based on type: 'border-l-4 border-blue-500' for info, 'border-green-500' for success, 'border-yellow-500' for warning, 'border-red-500' for error. Include timestamp, message, and close button."
+    },
+    {
+      "id": "settings-page",
+      "title": "Página de Configurações",
+      "description": "Interface para configurações do sistema",
+      "content": "Create a SettingsPage component using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Settings sections with 'bg-white rounded-lg shadow-md p-6'. Form inputs with 'border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500'. Include toggle switches, select dropdowns, and 'Save Changes' button with 'bg-blue-600 hover:bg-blue-700'."
+    }
+  ]
+}

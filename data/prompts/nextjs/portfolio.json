@@ -1,0 +1,48 @@
+{
+  "language": "nextjs",
+  "objective": "portfolio",
+  "prompts": [
+    {
+      "id": "nextjs-portfolio-hero",
+      "title": "Seção Hero do Portfolio Next.js",
+      "description": "Apresentação inicial em Next.js",
+      "content": "Create a PortfolioHero Next.js component using Tailwind CSS. Use 'min-h-screen flex items-center justify-center bg-gradient-to-br from-green-900 via-blue-900 to-purple-900'. Implement Next.js Image for profile photo optimization. Add animated text with CSS animations. Include call-to-action buttons with Next.js Link routing."
+    },
+    {
+      "id": "nextjs-portfolio-projects",
+      "title": "Grid de Projetos Next.js",
+      "description": "Exibição de trabalhos em Next.js",
+      "content": "Build a PortfolioProjects Next.js component using Tailwind CSS. Use getStaticProps for project data. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'. Add project filtering with Next.js router state. Include Next.js Image for project screenshots and hover overlays."
+    },
+    {
+      "id": "nextjs-project-details",
+      "title": "Detalhes do Projeto Next.js",
+      "description": "Página completa de projeto",
+      "content": "Create a ProjectDetails Next.js page using Tailwind CSS. Use getStaticPaths and getStaticProps for dynamic routing. Implement 'max-w-6xl mx-auto space-y-8' layout. Add project gallery with Next.js Image optimization. Include tech stack badges and live demo links."
+    },
+    {
+      "id": "nextjs-skills-section",
+      "title": "Seção de Habilidades Next.js",
+      "description": "Demonstração de skills em Next.js",
+      "content": "Build a SkillsSection Next.js component using Tailwind CSS. Use 'grid grid-cols-2 md:grid-cols-4 gap-6' for skill cards. Implement progress bars with React state. Add animated skill bars with intersection observer. Include skill icons with Next.js Image optimization."
+    },
+    {
+      "id": "nextjs-about-section",
+      "title": "Seção Sobre Next.js",
+      "description": "Informações pessoais em Next.js",
+      "content": "Create an AboutSection Next.js component using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12 items-center'. Implement timeline with getStaticProps data. Add smooth scroll animations with intersection observer. Include profile image with Next.js Image optimization."
+    },
+    {
+      "id": "nextjs-contact-section",
+      "title": "Seção de Contato Next.js",
+      "description": "Formulário de contato em Next.js",
+      "content": "Build a ContactSection Next.js component using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12'. Implement contact form with React Hook Form. Add form submission with Next.js API routes. Include social links and contact information with proper schema markup."
+    },
+    {
+      "id": "nextjs-portfolio-navigation",
+      "title": "Navegação do Portfolio Next.js",
+      "description": "Menu responsivo em Next.js",
+      "content": "Create a PortfolioNavigation Next.js component using Tailwind CSS. Use 'fixed top-0 w-full bg-white/90 backdrop-blur-sm'. Implement mobile menu with React state. Add smooth scroll to sections with Next.js Link. Include active section highlighting with useRouter hook and scroll event listeners."
+    }
+  ]
+}

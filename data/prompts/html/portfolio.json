@@ -1,0 +1,48 @@
+{
+  "language": "html",
+  "objective": "portfolio",
+  "prompts": [
+    {
+      "id": "html-portfolio-hero",
+      "title": "Seção Hero do Portfolio HTML",
+      "description": "Apresentação inicial em HTML",
+      "content": "Create a portfolio hero section using HTML5 and Tailwind CSS. Use 'min-h-screen flex items-center justify-center bg-gradient-to-br from-green-900 via-blue-900 to-purple-900'. Include profile image with proper alt text. Add animated text with CSS animations. Implement call-to-action buttons with proper anchor elements."
+    },
+    {
+      "id": "html-portfolio-projects",
+      "title": "Grid de Projetos HTML",
+      "description": "Exibição de trabalhos em HTML",
+      "content": "Build a portfolio projects grid using HTML and Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'. Each project card with 'bg-white rounded-xl shadow-lg hover:shadow-2xl'. Include project images with proper alt text. Add project overlay with details on hover using CSS."
+    },
+    {
+      "id": "html-project-details",
+      "title": "Detalhes do Projeto HTML",
+      "description": "Página completa de projeto",
+      "content": "Create a project details page using HTML5 and Tailwind CSS. Use 'max-w-6xl mx-auto space-y-8' for layout. Implement project gallery with proper figure and figcaption elements. Add project description and tech stack with proper semantic markup. Include live demo and GitHub links."
+    },
+    {
+      "id": "html-skills-section",
+      "title": "Seção de Habilidades HTML",
+      "description": "Demonstração de skills em HTML",
+      "content": "Build a skills section using HTML and Tailwind CSS. Use 'grid grid-cols-2 md:grid-cols-4 gap-6' for skill cards. Each skill with progress bar using CSS. Add skill icons with proper alt text. Include skill names and descriptions with proper heading hierarchy."
+    },
+    {
+      "id": "html-about-section",
+      "title": "Seção Sobre HTML",
+      "description": "Informações pessoais em HTML",
+      "content": "Create an about section using HTML5 semantic elements and Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12 items-center'. Include profile image with proper alt text. Add bio text and experience highlights. Implement timeline with proper ordered/unordered lists."
+    },
+    {
+      "id": "html-contact-section",
+      "title": "Seção de Contato HTML",
+      "description": "Formulário de contato em HTML",
+      "content": "Build a contact section using HTML form elements and Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-2 gap-12'. Implement contact form with proper input types and labels. Add social links with proper anchor elements. Include contact information with proper address element."
+    },
+    {
+      "id": "html-portfolio-navigation",
+      "title": "Navegação do Portfolio HTML",
+      "description": "Menu responsivo em HTML",
+      "content": "Create a portfolio navigation using HTML nav element and Tailwind CSS. Use 'fixed top-0 w-full bg-white/90 backdrop-blur-sm'. Implement mobile menu with checkbox hack. Add smooth scroll links to sections. Include active section highlighting with CSS and proper anchor elements."
+    }
+  ]
+}

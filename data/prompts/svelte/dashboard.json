@@ -1,0 +1,48 @@
+{
+  "language": "svelte",
+  "objective": "dashboard",
+  "prompts": [
+    {
+      "id": "svelte-dashboard-layout",
+      "title": "Layout de Dashboard Svelte",
+      "description": "Estrutura base para painel administrativo",
+      "content": "Create a DashboardLayout Svelte component using Tailwind CSS. Use 'flex h-screen' for main container. Implement responsive sidebar with reactive mobile menu state. Use SvelteKit layout system for consistent structure. Add header with user menu and notification center. Include proper TypeScript interfaces for layout props."
+    },
+    {
+      "id": "svelte-stats-cards",
+      "title": "Cards de Estatísticas Svelte",
+      "description": "Componentes para métricas do dashboard",
+      "content": "Build StatsCards Svelte components using Tailwind CSS. Use {#each} blocks for card iteration. Implement 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6' layout. Add reactive data binding for dynamic values. Include trend indicators with conditional styling and Svelte transitions for value changes."
+    },
+    {
+      "id": "svelte-data-table",
+      "title": "Tabela de Dados Svelte",
+      "description": "Componente de tabela com funcionalidades",
+      "content": "Create a DataTable Svelte component using Tailwind CSS. Use {#each} for row iteration with {#key} expressions. Implement sorting with reactive sort state. Add pagination component with page size options. Include search functionality with debounced input. Add action buttons with event dispatchers."
+    },
+    {
+      "id": "svelte-charts",
+      "title": "Gráficos e Visualizações Svelte",
+      "description": "Componentes de gráficos para dashboard",
+      "content": "Build Charts Svelte components using Tailwind CSS and Chart.js. Use 'grid grid-cols-1 lg:grid-cols-2 gap-6' for layout. Implement reactive chart data updates. Add chart containers with 'bg-white rounded-lg shadow-md p-6'. Include chart legends and responsive behavior with Svelte's reactive statements."
+    },
+    {
+      "id": "svelte-user-management",
+      "title": "Gerenciamento de Usuários Svelte",
+      "description": "CRUD de usuários em Svelte",
+      "content": "Create UserManagement Svelte components using Tailwind CSS. Use {#each} for user list with {#key} blocks. Implement user form with bind:value. Add role management with select dropdowns. Include search and filter functionality with reactive statements. Add modal dialogs for user actions."
+    },
+    {
+      "id": "svelte-notifications",
+      "title": "Sistema de Notificações Svelte",
+      "description": "Painel de alertas e notificações",
+      "content": "Build Notifications Svelte components using Tailwind CSS. Use {#each} for notification iteration. Implement different notification types with reactive styling. Add dismiss functionality with event handlers. Create notification store for state management. Include toast notifications with Svelte transitions."
+    },
+    {
+      "id": "svelte-settings",
+      "title": "Página de Configurações Svelte",
+      "description": "Interface de configurações do sistema",
+      "content": "Create Settings Svelte components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement reactive forms with bind:value. Add file upload component for profile pictures. Include toggle switches and select dropdowns. Add form validation and save functionality with loading states."
+    }
+  ]
+}

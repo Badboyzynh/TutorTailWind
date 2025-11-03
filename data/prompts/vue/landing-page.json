@@ -1,0 +1,48 @@
+{
+  "language": "vue",
+  "objective": "landing-page",
+  "prompts": [
+    {
+      "id": "vue-setup",
+      "title": "Setup Inicial Vue + Tailwind",
+      "description": "Configuração do projeto Vue.js com Tailwind CSS",
+      "content": "Create a Vue.js project using Vue CLI or Vite. Install Tailwind CSS following the official documentation. Configure the tailwind.config.js file with custom colors and fonts. Set up Vue Router for navigation and create a basic folder structure with components, views, and composables. Implement a responsive base layout using Tailwind utility classes."
+    },
+    {
+      "id": "vue-hero-section",
+      "title": "Seção Hero Vue",
+      "description": "Componente hero responsivo em Vue.js",
+      "content": "Create a HeroSection Vue component using Tailwind CSS. Use template with 'min-h-screen bg-gradient-to-r from-blue-600 to-purple-600 flex items-center'. Implement reactive data for dynamic content. Add smooth animations with Vue transitions and 'transition-all duration-300'. Include call-to-action buttons with hover effects using 'hover:scale-105' and Vue event handlers."
+    },
+    {
+      "id": "vue-navigation",
+      "title": "Menu de Navegação Vue",
+      "description": "Componente de navegação responsivo",
+      "content": "Build a Navigation component in Vue.js with Tailwind CSS. Use v-for for menu items and v-bind for dynamic classes. Implement mobile hamburger menu with v-show and transition animations. Add active link highlighting with 'router-link-active' and 'text-blue-600'. Include smooth scroll behavior and Vue Router integration."
+    },
+    {
+      "id": "vue-features-grid",
+      "title": "Grid de Recursos Vue",
+      "description": "Exibição de recursos em grid responsivo",
+      "content": "Create a FeaturesGrid Vue component using Tailwind CSS. Use v-for to iterate through features array. Implement 'grid grid-cols-1 md:grid-cols-3 gap-6' for responsive layout. Each feature card with hover animations 'hover:shadow-xl transform hover:-translate-y-1'. Include icons, titles, and descriptions with Vue props and slots for flexibility."
+    },
+    {
+      "id": "vue-testimonials",
+      "title": "Seção de Depoimentos",
+      "description": "Componente para mostrar feedback de usuários",
+      "content": "Build a TestimonialsSection in Vue.js with Tailwind CSS. Use v-for for testimonial cards with 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'. Each card with user avatar, name, company, and quote. Implement carousel functionality with Vue transitions. Add star ratings and smooth hover effects."
+    },
+    {
+      "id": "vue-contact-form",
+      "title": "Formulário de Contato Vue",
+      "description": "Formulário interativo com validação",
+      "content": "Create a ContactForm Vue component with Tailwind CSS. Use v-model for two-way data binding on form inputs. Implement form validation with computed properties and error messages. Style inputs with 'border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500'. Include form submission with Vue methods and loading states."
+    },
+    {
+      "id": "vue-footer",
+      "title": "Componente Footer Vue",
+      "description": "Rodapé com links e informações",
+      "content": "Build a Footer component in Vue.js using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-4 gap-8' for layout. Include social media links with v-for iteration. Add newsletter signup form with Vue data binding. Implement responsive design and proper spacing with Tailwind utilities."
+    }
+  ]
+}

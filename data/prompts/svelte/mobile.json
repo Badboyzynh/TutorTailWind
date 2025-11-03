@@ -1,0 +1,48 @@
+{
+  "language": "svelte",
+  "objective": "mobile",
+  "prompts": [
+    {
+      "id": "svelte-mobile-setup",
+      "title": "Setup Mobile Svelte",
+      "description": "Configuração para desenvolvimento mobile",
+      "content": "Create a Svelte project optimized for mobile using SvelteKit with PWA support. Install Tailwind CSS with mobile-specific configurations. Configure proper viewport meta tags and mobile breakpoints. Set up touch gestures and mobile-specific Svelte actions. Implement proper mobile layout patterns."
+    },
+    {
+      "id": "svelte-mobile-navigation",
+      "title": "Navegação Mobile Svelte",
+      "description": "Sistema de navegação para mobile",
+      "content": "Implement mobile navigation using SvelteKit routing with proper mobile UX. Use bottom navigation tabs with Svelte stores. Add swipe gestures with Svelte actions. Implement proper back button handling and navigation transitions. Include mobile-specific navigation patterns."
+    },
+    {
+      "id": "svelte-mobile-ui-components",
+      "title": "Componentes UI Mobile Svelte",
+      "description": "Componentes otimizados para mobile",
+      "content": "Create mobile UI components using Svelte and Tailwind CSS. Build touch-friendly buttons and inputs with proper sizing. Implement swipeable components with Svelte transitions. Add pull-to-refresh functionality with Svelte actions. Include proper haptic feedback and mobile interactions."
+    },
+    {
+      "id": "svelte-mobile-forms",
+      "title": "Formulários Mobile Svelte",
+      "description": "Formulários otimizados para dispositivos móveis",
+      "content": "Build mobile forms using Svelte bind:value with mobile optimizations. Implement keyboard-aware scrolling with Svelte actions. Add proper input types for mobile keyboards. Include form validation with Svelte reactive statements. Add proper mobile form patterns and accessibility."
+    },
+    {
+      "id": "svelte-mobile-api-integration",
+      "title": "Integração com API Mobile",
+      "description": "Consumo de APIs em ambiente mobile",
+      "content": "Implement API integration using SvelteKit load functions with mobile optimizations. Add offline support with service workers. Implement proper loading states and error handling for mobile networks. Use Svelte stores for API state management and caching."
+    },
+    {
+      "id": "svelte-mobile-storage",
+      "title": "Armazenamento Local Mobile",
+      "description": "Persistência de dados em dispositivos móveis",
+      "content": "Implement local storage using Svelte writable stores with localStorage. Add data synchronization with remote APIs using SvelteKit actions. Implement offline queue with Svelte stores. Include proper data migration and backup strategies for mobile apps."
+    },
+    {
+      "id": "svelte-mobile-deployment",
+      "title": "Build e Deployment Mobile",
+      "description": "Preparação para publicação mobile",
+      "content": "Configure SvelteKit project for mobile deployment with PWA support. Set up proper app icons and splash screens. Implement proper mobile app manifest. Add push notifications and deep linking. Configure proper mobile security and service worker caching."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "topics": [
+    {
+      "id": "installation",
+      "title": "Installation",
+      "description": "Learn how to install and configure Tailwind CSS in your project.",
+      "content": "Install Tailwind CSS using npm, yarn, or pnpm. Run 'npm install -D tailwindcss' then 'npx tailwindcss init' to create the configuration file. Add the @tailwind directives to your main CSS file. Configure your template paths in tailwind.config.js to include all HTML and component files."
+    },
+    {
+      "id": "utility-first",
+      "title": "Utility-First Fundamentals",
+      "description": "Understanding Tailwind's utility-first approach to styling.",
+      "content": "Tailwind CSS uses utility classes instead of predefined components. Instead of creating a .btn class, you apply classes like 'bg-blue-500 text-white px-4 py-2 rounded' directly to HTML elements. This approach makes it easy to build custom designs without leaving your HTML."
+    },
+    {
+      "id": "hover-focus-states",
+      "title": "Hover, Focus & Other States",
+      "description": "Adding interactive states to your elements.",
+      "content": "Use state modifiers like 'hover:', 'focus:', 'active:', 'disabled:'. Examples: 'hover:bg-blue-600' changes background on hover, 'focus:ring-2' adds a focus ring. Combine with responsive prefixes: 'md:hover:scale-105'. States work with all utilities."
+    },
+    {
+      "id": "responsive-design",
+      "title": "Responsive Design",
+      "description": "Building layouts that adapt to different screen sizes.",
+      "content": "Use responsive prefixes: 'sm:', 'md:', 'lg:', 'xl:', '2xl:'. Example: 'text-sm md:text-lg lg:text-xl' applies different text sizes at different breakpoints. Default breakpoints: sm (640px), md (768px), lg (1024px), xl (1280px), 2xl (1536px). Mobile-first approach."
+    },
+    {
+      "id": "dark-mode",
+      "title": "Dark Mode",
+      "description": "Implementing dark mode in your Tailwind CSS project.",
+      "content": "Enable dark mode by adding 'darkMode: 'class'' to tailwind.config.js. Use 'dark:' prefix for dark mode styles. Example: 'bg-white dark:bg-gray-800'. Toggle by adding/removing 'dark' class to html element. Supports system preference detection."
+    },
+    {
+      "id": "layout",
+      "title": "Layout",
+      "description": "Essential layout utilities for positioning and containers.",
+      "content": "Container: 'container' centers content with max-widths. Display: 'block', 'inline-block', 'inline', 'flex', 'inline-flex', 'grid', 'inline-grid', 'hidden'. Position: 'static', 'fixed', 'absolute', 'relative', 'sticky'. Z-index: 'z-0' through 'z-50'."
+    },
+    {
+      "id": "flexbox",
+      "title": "Flexbox",
+      "description": "Powerful flexbox utilities for modern layouts.",
+      "content": "Direction: 'flex-row', 'flex-row-reverse', 'flex-col', 'flex-col-reverse'. Wrapping: 'flex-wrap', 'flex-wrap-reverse', 'flex-nowrap'. Justify content: 'justify-start', 'justify-center', 'justify-end', 'justify-between', 'justify-around', 'justify-evenly'. Align items: 'items-start', 'items-center', 'items-end', 'items-baseline', 'items-stretch'."
+    },
+    {
+      "id": "grid",
+      "title": "CSS Grid",
+      "description": "Advanced grid system for complex layouts.",
+      "content": "Grid template columns: 'grid-cols-1' through 'grid-cols-12', 'grid-cols-none'. Grid template rows: 'grid-rows-1' through 'grid-rows-6'. Gap: 'gap-0' through 'gap-96', 'gap-x-*', 'gap-y-*'. Grid column: 'col-span-1' through 'col-span-12', 'col-start-*', 'col-end-*'."
+    },
+    {
+      "id": "spacing",
+      "title": "Spacing",
+      "description": "Margin and padding utilities for consistent spacing.",
+      "content": "Margin: 'm-*', 'mx-*', 'my-*', 'mt-*', 'mr-*', 'mb-*', 'ml-*'. Padding: 'p-*', 'px-*', 'py-*', 'pt-*', 'pr-*', 'pb-*', 'pl-*'. Values: 0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 64, 72, 80, 96, auto, px, full."
+    },
+    {
+      "id": "sizing",
+      "title": "Sizing",
+      "description": "Width and height utilities for element dimensions.",
+      "content": "Width: 'w-*' (0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 64, 72, 80, 96, auto, px, 1/2, 1/3, 2/3, 1/4, 2/4, 3/4, 1/5, 2/5, 3/5, 4/5, 1/6, 2/6, 3/6, 4/6, 5/6, 1/12, 2/12, 3/12, 4/12, 5/12, 6/12, 7/12, 8/12, 9/12, 10/12, 11/12, full, screen, min, max, fit). Height follows same pattern."
+    },
+    {
+      "id": "typography",
+      "title": "Typography",
+      "description": "Text styling, fonts, and typographic utilities.",
+      "content": "Font size: 'text-xs' through 'text-9xl'. Font weight: 'font-thin', 'font-extralight', 'font-light', 'font-normal', 'font-medium', 'font-semibold', 'font-bold', 'font-extrabold', 'font-black'. Font family: 'font-sans', 'font-serif', 'font-mono'. Line height: 'leading-none', 'leading-tight', 'leading-snug', 'leading-normal', 'leading-relaxed', 'leading-loose'. Letter spacing: 'tracking-tighter', 'tracking-tight', 'tracking-normal', 'tracking-wide', 'tracking-wider', 'tracking-widest'."
+    },
+    {
+      "id": "text-color",
+      "title": "Text Color",
+      "description": "Text color utilities with full color palette.",
+      "content": "Text colors follow the same pattern as background colors: 'text-gray-500', 'text-blue-600', etc. All color names and intensities available. Opacity modifiers: 'text-black/50', 'text-white/75'. Custom colors can be defined in tailwind.config.js."
+    },
+    {
+      "id": "background-color",
+      "title": "Background Color",
+      "description": "Background color utilities for any element.",
+      "content": "Background colors: 'bg-gray-100', 'bg-blue-500', 'bg-green-600', etc. All Tailwind colors available. Opacity: 'bg-black/50', 'bg-white/25'. Gradients: 'bg-gradient-to-r', 'bg-gradient-to-br', 'from-blue-500', 'to-purple-600', 'via-pink-500'."
+    },
+    {
+      "id": "border",
+      "title": "Border",
+      "description": "Border styling, width, color, and radius utilities.",
+      "content": "Border width: 'border', 'border-0', 'border-2', 'border-4', 'border-8', 'border-t', 'border-r', 'border-b', 'border-l'. Border color: 'border-gray-300', 'border-blue-500', etc. Border radius: 'rounded-none', 'rounded-sm', 'rounded', 'rounded-md', 'rounded-lg', 'rounded-xl', 'rounded-2xl', 'rounded-3xl', 'rounded-full'. Border style: 'border-solid', 'border-dashed', 'border-dotted', 'border-double', 'border-hidden', 'border-none'."
+    },
+    {
+      "id": "effects",
+      "title": "Effects",
+      "description": "Shadow, opacity, and visual effect utilities.",
+      "content": "Box shadow: 'shadow-sm', 'shadow', 'shadow-md', 'shadow-lg', 'shadow-xl', 'shadow-2xl', 'shadow-inner', 'shadow-none'. Opacity: 'opacity-0' through 'opacity-100'. Mix blend mode: 'mix-blend-normal', 'mix-blend-multiply', etc. Background blend mode: 'bg-blend-normal', 'bg-blend-multiply', etc."
+    },
+    {
+      "id": "filters",
+      "title": "Filters",
+      "description": "CSS filter utilities for visual effects.",
+      "content": "Blur: 'blur-none', 'blur-sm', 'blur', 'blur-md', 'blur-lg', 'blur-xl', 'blur-2xl', 'blur-3xl'. Brightness: 'brightness-0' through 'brightness-200'. Contrast: 'contrast-0' through 'contrast-200'. Grayscale: 'grayscale-0', 'grayscale'. Invert: 'invert-0', 'invert'. Sepia: 'sepia-0', 'sepia'. Hue rotate: 'hue-rotate-0', 'hue-rotate-15', etc. Drop shadow: 'drop-shadow-sm', 'drop-shadow', 'drop-shadow-md', 'drop-shadow-lg', 'drop-shadow-xl', 'drop-shadow-2xl'."
+    },
+    {
+      "id": "tables",
+      "title": "Tables",
+      "description": "Table styling utilities for data presentation.",
+      "content": "Border collapse: 'border-collapse', 'border-separate'. Table layout: 'table-auto', 'table-fixed'. Border spacing: 'border-spacing-0' through 'border-spacing-96'. Caption side: 'caption-top', 'caption-bottom'."
+    },
+    {
+      "id": "transitions",
+      "title": "Transitions & Animation",
+      "description": "Smooth transitions and animation utilities.",
+      "content": "Transition property: 'transition-none', 'transition-all', 'transition-colors', 'transition-opacity', 'transition-shadow', 'transition-transform'. Duration: 'duration-75', 'duration-100', 'duration-150', 'duration-200', 'duration-300', 'duration-500', 'duration-700', 'duration-1000'. Timing: 'ease-linear', 'ease-in', 'ease-out', 'ease-in-out'. Delay: 'delay-75', 'delay-100', etc."
+    },
+    {
+      "id": "transforms",
+      "title": "Transforms",
+      "description": "CSS transform utilities for scaling, rotating, and translating.",
+      "content": "Scale: 'scale-0', 'scale-50', 'scale-75', 'scale-90', 'scale-95', 'scale-100', 'scale-105', 'scale-110', 'scale-125', 'scale-150'. Rotate: 'rotate-0', 'rotate-1', 'rotate-2', ..., 'rotate-180'. Translate: 'translate-x-0', 'translate-x-1', 'translate-x-2', ..., 'translate-x-full'. Skew: 'skew-x-0', 'skew-x-1', etc."
+    },
+    {
+      "id": "interactivity",
+      "title": "Interactivity",
+      "description": "Interactive utilities for user engagement.",
+      "content": "Cursor: 'cursor-auto', 'cursor-default', 'cursor-pointer', 'cursor-wait', 'cursor-text', 'cursor-move', 'cursor-help', 'cursor-not-allowed'. User select: 'select-none', 'select-text', 'select-all', 'select-auto'. Will change: 'will-change-auto', 'will-change-scroll', 'will-change-transform', 'will-change-opacity'. Scroll behavior: 'scroll-auto', 'scroll-smooth'."
+    },
+    {
+      "id": "svg",
+      "title": "SVG",
+      "description": "SVG-specific utilities for scalable graphics.",
+      "content": "Fill: 'fill-current', 'fill-gray-500', etc. Stroke: 'stroke-current', 'stroke-gray-500', etc. Stroke width: 'stroke-0', 'stroke-1', 'stroke-2'. All color utilities work with fill and stroke."
+    },
+    {
+      "id": "accessibility",
+      "title": "Accessibility",
+      "description": "Utilities for better accessibility support.",
+      "content": "Screen readers: 'sr-only', 'not-sr-only'. Reduced motion: 'motion-reduce:*', 'motion-safe:*'. High contrast: 'contrast-more:*'. Prefers color scheme: 'dark:*'. Forced colors: 'forced-colors:*'."
+    },
+    {
+      "id": "configuration",
+      "title": "Configuration",
+      "description": "Customizing Tailwind CSS for your project.",
+      "content": "Configure colors, spacing, fonts, breakpoints in tailwind.config.js. Add custom utilities with @layer utilities. Create component classes with @layer components. Use @apply to extract repeated patterns. Configure content paths for purging unused styles."
+    },
+    {
+      "id": "functions-directives",
+      "title": "Functions & Directives",
+      "description": "Tailwind's CSS functions and directives.",
+      "content": "@tailwind base, @tailwind components, @tailwind utilities. @apply for extracting utilities. @layer for organizing styles. @config for referencing config values. theme() function for accessing config values. screen() function for breakpoints."
+    },
+    {
+      "id": "optimizing",
+      "title": "Optimizing for Production",
+      "description": "Best practices for production builds.",
+      "content": "Configure content paths for proper purging. Use @tailwindcss/forms, @tailwindcss/typography plugins. Enable JIT mode for faster builds. Use CSS imports strategically. Configure browser targets. Use PostCSS for processing."
+    }
+  ]
+}

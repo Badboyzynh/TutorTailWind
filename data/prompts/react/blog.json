@@ -1,0 +1,48 @@
+{
+  "language": "react",
+  "objective": "blog",
+  "prompts": [
+    {
+      "id": "blog-layout",
+      "title": "Layout de Blog",
+      "description": "Estrutura base para site de blog",
+      "content": "Create a BlogLayout component using Tailwind CSS. Use 'min-h-screen bg-gray-50' for background. Header with navigation 'bg-white shadow-sm border-b'. Main content with 'max-w-4xl mx-auto px-4 py-8'. Footer with 'bg-gray-800 text-white'. Include responsive navigation with mobile menu toggle and 'md:flex md:items-center md:justify-between'."
+    },
+    {
+      "id": "blog-post-card",
+      "title": "Card de Post de Blog",
+      "description": "Componente para preview de posts",
+      "content": "Build a BlogPostCard component with Tailwind CSS. Use 'bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300'. Image with 'aspect-video object-cover'. Content with 'p-6', title 'text-xl font-bold mb-2', excerpt 'text-gray-600 mb-4', and metadata with 'flex items-center text-sm text-gray-500'. Include read more link with 'text-blue-600 hover:text-blue-800'."
+    },
+    {
+      "id": "blog-post-page",
+      "title": "Página de Post Completo",
+      "description": "Layout para artigo completo",
+      "content": "Create a BlogPostPage component using Tailwind CSS. Use 'max-w-4xl mx-auto px-4 py-8'. Header with title 'text-4xl font-bold mb-4', metadata 'text-gray-600 mb-8', and featured image 'rounded-lg mb-8'. Content with 'prose prose-lg max-w-none' (if using @tailwindcss/typography). Include author bio, related posts, and social sharing buttons."
+    },
+    {
+      "id": "blog-sidebar",
+      "title": "Sidebar do Blog",
+      "description": "Componente lateral com widgets",
+      "content": "Build a BlogSidebar component with Tailwind CSS. Use 'space-y-8' for widgets. Recent posts with 'space-y-4', each with thumbnail 'w-16 h-16 object-cover rounded', title, and date. Categories list with 'space-y-2', tags with 'flex flex-wrap gap-2', and newsletter signup form. Include search bar with 'relative' and 'absolute' positioning for icon."
+    },
+    {
+      "id": "blog-categories",
+      "title": "Página de Categorias",
+      "description": "Listagem de posts por categoria",
+      "content": "Create a BlogCategories component using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6' for category cards. Each card with 'bg-white rounded-lg shadow-md p-6 hover:shadow-xl transition-shadow', icon, title 'text-xl font-bold', description, and post count. Include breadcrumb navigation and category filter buttons."
+    },
+    {
+      "id": "blog-search",
+      "title": "Página de Busca",
+      "description": "Interface de busca de conteúdo",
+      "content": "Build a BlogSearch component with Tailwind CSS. Search form with 'max-w-2xl mx-auto mb-8', input 'w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500', and search button. Results with 'grid gap-6', each result showing title, excerpt, and highlighted search terms. Include pagination and 'no results' state."
+    },
+    {
+      "id": "blog-author-page",
+      "title": "Página do Autor",
+      "description": "Perfil e posts de um autor",
+      "content": "Create a BlogAuthorPage component using Tailwind CSS. Author profile with 'text-center mb-8', avatar 'w-32 h-32 rounded-full mx-auto mb-4', name 'text-3xl font-bold', bio, and social links. Posts grid with 'grid grid-cols-1 md:grid-cols-2 gap-6'. Include author stats (total posts, followers) and follow button with 'bg-blue-600 hover:bg-blue-700'."
+    }
+  ]
+}

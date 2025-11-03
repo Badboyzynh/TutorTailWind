@@ -1,0 +1,48 @@
+{
+  "language": "react",
+  "objective": "saas",
+  "prompts": [
+    {
+      "id": "saas-pricing",
+      "title": "Página de Preços (Pricing)",
+      "description": "Tabela de preços para SaaS",
+      "content": "Create a SaaSPricing component using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto'. Each pricing card with 'bg-white rounded-lg shadow-xl border-2 hover:border-blue-500 transition-colors'. Popular plan highlighted with 'ring-2 ring-blue-500 scale-105'. Include plan name, price, features list with checkmarks, and CTA button with 'bg-blue-600 hover:bg-blue-700'."
+    },
+    {
+      "id": "saas-dashboard",
+      "title": "Dashboard do Usuário",
+      "description": "Painel principal do SaaS",
+      "content": "Build a SaaSDashboard component with Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-4 gap-6'. Sidebar with navigation 'bg-gray-800 text-white w-64 fixed h-full'. Main content with 'lg:ml-64'. Include welcome message, quick stats cards, recent activity feed, and usage charts. Use consistent spacing with 'p-6' and 'space-y-6'."
+    },
+    {
+      "id": "saas-onboarding",
+      "title": "Fluxo de Onboarding",
+      "description": "Processo de configuração inicial",
+      "content": "Create a SaaSOnboarding component using Tailwind CSS. Use step indicator with 'flex items-center justify-center space-x-4 mb-8'. Each step circle with 'w-10 h-10 rounded-full flex items-center justify-center' and active state 'bg-blue-600 text-white'. Content area with 'max-w-md mx-auto text-center'. Include progress bar with 'w-full bg-gray-200 rounded-full h-2' and animated progress indicator."
+    },
+    {
+      "id": "saas-settings",
+      "title": "Página de Configurações",
+      "description": "Gerenciamento de conta e preferências",
+      "content": "Build a SaaSSettings component with Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8'. Settings sections with 'bg-white rounded-lg shadow-md p-6'. Form inputs with 'border border-gray-300 rounded-lg px-4 py-2 focus:ring-2 focus:ring-blue-500'. Include profile photo upload, notification toggles, billing information, and danger zone with 'bg-red-50 border border-red-200'."
+    },
+    {
+      "id": "saas-features",
+      "title": "Página de Recursos",
+      "description": "Demonstração das funcionalidades",
+      "content": "Create a SaaSFeatures component using Tailwind CSS. Use 'space-y-16' for feature sections. Each feature with 'grid grid-cols-1 lg:grid-cols-2 gap-12 items-center'. Left side with feature description, right side with screenshot or demo. Include feature icons, titles 'text-3xl font-bold', descriptions, and call-to-action buttons. Use alternating layout with 'lg:flex-row-reverse'."
+    },
+    {
+      "id": "saas-billing",
+      "title": "Sistema de Cobrança",
+      "description": "Gerenciamento de assinaturas e pagamentos",
+      "content": "Build a SaaSBilling component with Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8'. Current plan card with 'bg-white rounded-lg shadow-md p-6'. Billing history table with 'overflow-x-auto' and 'min-w-full divide-y divide-gray-200'. Payment method section with credit card form. Include upgrade/downgrade buttons and cancellation flow with warning colors 'text-red-600 bg-red-50'."
+    },
+    {
+      "id": "saas-admin-panel",
+      "title": "Painel Administrativo",
+      "description": "Interface para administradores",
+      "content": "Create a SaaSAdminPanel component using Tailwind CSS. Use 'flex h-screen bg-gray-100'. Sidebar navigation with 'w-64 bg-white shadow-lg'. Main content with 'flex-1 overflow-auto'. Include user management table, analytics charts, system settings, and audit logs. Use data tables with sorting, filtering, and pagination. Include action buttons with appropriate colors for different operations."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "language": "html",
+  "objective": "landing-page",
+  "prompts": [
+    {
+      "id": "html-landing-layout",
+      "title": "Layout de Landing Page HTML",
+      "description": "Estrutura base para landing page",
+      "content": "Create a landing page layout using HTML5 semantic elements and Tailwind CSS. Use 'min-h-screen' for full height sections. Structure with header, multiple sections, and footer. Implement smooth scrolling with CSS scroll-behavior. Add proper meta tags and Open Graph tags for social sharing. Include favicon and proper document structure."
+    },
+    {
+      "id": "html-hero-section",
+      "title": "Seção Hero HTML",
+      "description": "Cabeçalho impactante da landing",
+      "content": "Build a hero section using HTML and Tailwind CSS. Use 'min-h-screen flex items-center justify-center bg-gradient-to-r from-blue-600 to-purple-600'. Include compelling headline with 'text-4xl md:text-6xl font-bold'. Add hero image or video background. Implement call-to-action buttons with 'bg-white text-blue-600 hover:bg-gray-100'. Add scroll indicator animation."
+    },
+    {
+      "id": "html-navigation",
+      "title": "Menu de Navegação HTML",
+      "description": "Navegação responsiva em HTML puro",
+      "content": "Create a responsive navigation using HTML nav element and Tailwind CSS. Use 'fixed top-0 w-full bg-white/90 backdrop-blur-sm'. Implement mobile menu with checkbox hack for hamburger toggle. Add smooth scroll links to page sections. Include logo and call-to-action button in navigation. Use proper ARIA labels for accessibility."
+    },
+    {
+      "id": "html-features-section",
+      "title": "Seção de Recursos HTML",
+      "description": "Demonstração de funcionalidades",
+      "content": "Build a features section using HTML and Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-3 gap-8' for feature cards. Each feature with icon, heading, and description. Implement hover animations with CSS transitions. Add proper heading hierarchy with h2, h3 elements. Include feature screenshots or illustrations."
+    },
+    {
+      "id": "html-testimonials",
+      "title": "Seção de Depoimentos HTML",
+      "description": "Feedback de clientes",
+      "content": "Create a testimonials section using HTML blockquote elements and Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'. Each testimonial with customer photo, name, company, and quote. Add star ratings with SVG icons. Implement carousel with CSS animations. Include proper citation elements."
+    },
+    {
+      "id": "html-contact-form",
+      "title": "Formulário de Contato HTML",
+      "description": "Formulário de captação de leads",
+      "content": "Build a contact form using HTML form elements and Tailwind CSS. Use proper input types and labels. Implement 'grid grid-cols-1 md:grid-cols-2 gap-4' for form layout. Add form validation with HTML5 attributes. Style submit button with 'bg-blue-600 hover:bg-blue-700 w-full'. Include success/error message areas."
+    },
+    {
+      "id": "html-footer",
+      "title": "Rodapé da Landing HTML",
+      "description": "Informações finais e links",
+      "content": "Create a footer using HTML and Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-4 gap-8' for footer columns. Include company info, quick links, social media icons, and newsletter signup. Add copyright notice and legal links. Implement proper semantic HTML with address element for contact info."
+    }
+  ]
+}

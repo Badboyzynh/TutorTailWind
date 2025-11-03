@@ -1,0 +1,48 @@
+{
+  "language": "html",
+  "objective": "mobile",
+  "prompts": [
+    {
+      "id": "html-mobile-layout",
+      "title": "Layout Mobile HTML",
+      "description": "Estrutura otimizada para mobile",
+      "content": "Create a mobile-first layout using HTML5 and Tailwind CSS. Use proper viewport meta tag and mobile breakpoints. Implement touch-friendly elements with minimum 44px touch targets. Add proper mobile navigation patterns. Include responsive images with proper srcset attributes."
+    },
+    {
+      "id": "html-mobile-navigation",
+      "title": "Navegação Mobile HTML",
+      "description": "Menu de navegação otimizado para mobile",
+      "content": "Build mobile navigation using HTML and Tailwind CSS. Implement hamburger menu with checkbox hack. Use 'fixed bottom-0' for bottom navigation tabs. Add proper touch targets and swipe gestures with CSS. Include back buttons and proper navigation hierarchy."
+    },
+    {
+      "id": "html-mobile-ui-components",
+      "title": "Componentes UI Mobile HTML",
+      "description": "Componentes otimizados para toque",
+      "content": "Create mobile UI components using HTML and Tailwind CSS. Build touch-friendly buttons with proper sizing. Implement swipeable carousels with CSS transforms. Add pull-to-refresh functionality. Include proper loading states and micro-interactions."
+    },
+    {
+      "id": "html-mobile-forms",
+      "title": "Formulários Mobile HTML",
+      "description": "Formulários otimizados para dispositivos móveis",
+      "content": "Build mobile forms using HTML input types and Tailwind CSS. Use proper input modes for mobile keyboards. Implement form validation with HTML5 attributes. Add proper label associations and accessibility. Include autocomplete attributes for better UX."
+    },
+    {
+      "id": "html-mobile-performance",
+      "title": "Performance Mobile HTML",
+      "description": "Otimização de performance para mobile",
+      "content": "Implement mobile performance optimizations using HTML and Tailwind CSS. Use proper image optimization with WebP format. Add lazy loading for images and content. Implement critical CSS inlining. Include proper caching headers and service worker setup."
+    },
+    {
+      "id": "html-mobile-pwa",
+      "title": "PWA Features HTML",
+      "description": "Funcionalidades de Progressive Web App",
+      "content": "Create PWA features using HTML and Tailwind CSS. Add proper web app manifest. Implement service worker for offline functionality. Add install prompt and proper app icons. Include proper meta tags for mobile app-like experience."
+    },
+    {
+      "id": "html-mobile-deployment",
+      "title": "Deployment Mobile HTML",
+      "description": "Preparação para publicação mobile",
+      "content": "Prepare mobile deployment using HTML and Tailwind CSS. Configure proper meta tags for app stores. Add proper app icons and splash screens. Implement proper viewport and scaling. Include proper mobile SEO and app indexing."
+    }
+  ]
+}

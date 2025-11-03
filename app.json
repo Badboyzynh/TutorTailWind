@@ -3,23 +3,28 @@
     "name": "TutorTailWind",
     "slug": "TutorTailWind",
     "version": "1.0.0",
+    "primaryColor": "#3B82F6",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "tutortailwind",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "buildNumber": "1.0.0",
+      "bundleIdentifier": "com.tutortailwind.app"
     },
     "android": {
+      "package": "com.tutortailwind.app",
+      "versionCode": 1,
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "permissions": [],
+      "edgeToEdgeEnabled": false,
+      "predictiveBackGestureEnabled": true
     },
     "web": {
       "output": "static",
@@ -32,17 +37,25 @@
         {
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
-          "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
-          "dark": {
-            "backgroundColor": "#000000"
-          }
+          "resizeMode": "contain"
         }
       ]
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "ab8c328b-eb02-4fdf-9de0-9d8e5157c279"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/ab8c328b-eb02-4fdf-9de0-9d8e5157c279"
     }
   }
 }

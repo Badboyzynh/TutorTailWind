@@ -1,0 +1,48 @@
+{
+  "language": "nextjs",
+  "objective": "landing-page",
+  "prompts": [
+    {
+      "id": "nextjs-setup",
+      "title": "Setup Inicial Next.js + Tailwind",
+      "description": "Configuração do projeto Next.js com Tailwind CSS",
+      "content": "Create a Next.js project using 'npx create-next-app@latest' with TypeScript and Tailwind CSS. Configure the tailwind.config.js file with custom design tokens and responsive breakpoints. Set up proper folder structure with components, pages, and lib directories. Implement global styles and optimize for production builds. Add proper meta tags and Open Graph configuration."
+    },
+    {
+      "id": "nextjs-hero-section",
+      "title": "Seção Hero Next.js",
+      "description": "Componente hero responsivo em Next.js",
+      "content": "Create a HeroSection Next.js component using Tailwind CSS. Use Next.js Image component for optimized images. Implement 'min-h-screen bg-gradient-to-r from-blue-600 to-purple-600 flex items-center justify-center'. Add dynamic content with props and TypeScript interfaces. Include call-to-action buttons with Next.js Link for routing."
+    },
+    {
+      "id": "nextjs-navigation",
+      "title": "Menu de Navegação Next.js",
+      "description": "Navegação responsiva com Next.js",
+      "content": "Build a Navigation Next.js component using Tailwind CSS. Use Next.js useRouter hook for active link highlighting. Implement mobile hamburger menu with React state. Add smooth scroll functionality and proper ARIA attributes. Include Next.js Link components for client-side navigation and SEO optimization."
+    },
+    {
+      "id": "nextjs-features-grid",
+      "title": "Grid de Recursos Next.js",
+      "description": "Exibição de recursos em grid responsivo",
+      "content": "Create a FeaturesGrid Next.js component using Tailwind CSS. Use map() for feature iteration with proper key props. Implement 'grid grid-cols-1 md:grid-cols-3 gap-8' for responsive layout. Add hover animations and Next.js Image components for feature icons. Include proper TypeScript typing for feature data."
+    },
+    {
+      "id": "nextjs-testimonials",
+      "title": "Seção de Depoimentos Next.js",
+      "description": "Feedback de usuários com Next.js",
+      "content": "Build a TestimonialsSection Next.js component using Tailwind CSS. Use map() for testimonial iteration. Implement carousel with React state management. Add Next.js Image for user avatars. Include proper alt text and loading optimization. Add star ratings and client testimonials with proper citation markup."
+    },
+    {
+      "id": "nextjs-contact-form",
+      "title": "Formulário de Contato Next.js",
+      "description": "Formulário interativo com validação",
+      "content": "Create a ContactForm Next.js component using Tailwind CSS. Use React hooks for form state management. Implement form validation with proper error messages. Add form submission with Next.js API routes. Include loading states and success/error feedback. Use proper form accessibility attributes."
+    },
+    {
+      "id": "nextjs-footer",
+      "title": "Componente Footer Next.js",
+      "description": "Rodapé com links e informações",
+      "content": "Build a Footer Next.js component using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-4 gap-8' for layout. Include Next.js Link components for navigation. Add newsletter signup form with API integration. Implement proper semantic HTML and social media links with proper rel attributes."
+    }
+  ]
+}

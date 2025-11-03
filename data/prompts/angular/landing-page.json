@@ -1,0 +1,48 @@
+{
+  "language": "angular",
+  "objective": "landing-page",
+  "prompts": [
+    {
+      "id": "angular-setup",
+      "title": "Setup Inicial Angular + Tailwind",
+      "description": "Configuração do projeto Angular com Tailwind CSS",
+      "content": "Create an Angular project using Angular CLI with proper TypeScript setup. Install Tailwind CSS following the official documentation. Configure the tailwind.config.js file with custom design tokens. Set up proper folder structure with components, services, and modules. Implement global styles and optimize for production builds."
+    },
+    {
+      "id": "angular-hero-section",
+      "title": "Seção Hero Angular",
+      "description": "Componente hero responsivo em Angular",
+      "content": "Create a HeroSection Angular component using Tailwind CSS. Use @Input() decorators for dynamic content. Implement 'min-h-screen bg-gradient-to-r from-blue-600 to-purple-600 flex items-center justify-center'. Add smooth animations with Angular animations. Include call-to-action buttons with (click) event handlers."
+    },
+    {
+      "id": "angular-navigation",
+      "title": "Menu de Navegação Angular",
+      "description": "Navegação responsiva com Angular Router",
+      "content": "Build a Navigation Angular component using Tailwind CSS. Use Angular RouterLink and routerLinkActive directives. Implement mobile hamburger menu with *ngIf directives. Add proper header styling and navigation guards. Include smooth scroll functionality and proper ARIA attributes."
+    },
+    {
+      "id": "angular-features-grid",
+      "title": "Grid de Recursos Angular",
+      "description": "Exibição de recursos em grid responsivo",
+      "content": "Create a FeaturesGrid Angular component using Tailwind CSS. Use *ngFor for feature iteration with trackBy function. Implement 'grid grid-cols-1 md:grid-cols-3 gap-8' for responsive layout. Add hover animations and proper TypeScript interfaces. Include feature icons and reactive data binding."
+    },
+    {
+      "id": "angular-testimonials",
+      "title": "Seção de Depoimentos Angular",
+      "description": "Feedback de usuários com Angular",
+      "content": "Build a TestimonialsSection Angular component using Tailwind CSS. Use *ngFor for testimonial iteration. Implement carousel with Angular reactive forms. Add star ratings with Angular pipes. Include customer data with proper TypeScript interfaces and input validation."
+    },
+    {
+      "id": "angular-contact-form",
+      "title": "Formulário de Contato Angular",
+      "description": "Formulário interativo com validação",
+      "content": "Create a ContactForm Angular component using Tailwind CSS. Use reactive forms with FormBuilder and Validators. Implement form validation with proper error messages. Add form submission with Angular HttpClient. Include loading states and success/error feedback with Angular animations."
+    },
+    {
+      "id": "angular-footer",
+      "title": "Componente Footer Angular",
+      "description": "Rodapé com links e informações",
+      "content": "Build a Footer Angular component using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-4 gap-8' for layout. Include newsletter signup with reactive forms. Add social media links with proper anchor elements. Implement proper semantic HTML and Angular services."
+    }
+  ]
+}

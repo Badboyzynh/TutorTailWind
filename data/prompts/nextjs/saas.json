@@ -1,0 +1,48 @@
+{
+  "language": "nextjs",
+  "objective": "saas",
+  "prompts": [
+    {
+      "id": "nextjs-pricing",
+      "title": "Página de Preços Next.js",
+      "description": "Tabela de preços para SaaS",
+      "content": "Create Pricing Next.js components using Tailwind CSS. Use 'grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto'. Implement pricing cards with 'bg-white rounded-lg shadow-xl border-2'. Use getStaticProps for pricing data. Add popular plan highlighting and toggle for monthly/yearly with React state."
+    },
+    {
+      "id": "nextjs-user-dashboard",
+      "title": "Dashboard do Usuário Next.js",
+      "description": "Painel principal do SaaS",
+      "content": "Build UserDashboard Next.js components using Tailwind CSS. Use 'grid grid-cols-1 lg:grid-cols-4 gap-6'. Implement sidebar navigation with Next.js Link. Add welcome section with user data from getServerSideProps. Include quick stats and activity feed with real-time data fetching."
+    },
+    {
+      "id": "nextjs-onboarding",
+      "title": "Fluxo de Onboarding Next.js",
+      "description": "Processo de configuração inicial",
+      "content": "Create Onboarding Next.js components using Tailwind CSS. Implement step indicator with progress state. Use getServerSideProps for user progress. Add form validation with React Hook Form. Implement smooth transitions and progress persistence with API routes."
+    },
+    {
+      "id": "nextjs-account-settings",
+      "title": "Configurações da Conta Next.js",
+      "description": "Gerenciamento de conta e preferências",
+      "content": "Build AccountSettings Next.js components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement tabbed interface with Next.js routing. Add file upload with Next.js Image optimization. Include notification preferences and API integration for settings persistence."
+    },
+    {
+      "id": "nextjs-features-showcase",
+      "title": "Demonstração de Recursos Next.js",
+      "description": "Showcase das funcionalidades",
+      "content": "Create FeaturesShowcase Next.js components using Tailwind CSS. Use getStaticProps for feature data. Implement alternating layouts with CSS Grid. Add interactive demos with React state. Include feature screenshots with Next.js Image and proper lazy loading."
+    },
+    {
+      "id": "nextjs-billing",
+      "title": "Sistema de Cobrança Next.js",
+      "description": "Gerenciamento de assinaturas",
+      "content": "Build Billing Next.js components using Tailwind CSS. Use 'max-w-4xl mx-auto space-y-8' for layout. Implement subscription management with API routes. Add billing history with pagination. Create payment method management and upgrade flows with proper error handling."
+    },
+    {
+      "id": "nextjs-admin-panel",
+      "title": "Painel Administrativo Next.js",
+      "description": "Interface para administradores",
+      "content": "Create AdminPanel Next.js components using Tailwind CSS. Use 'flex h-screen bg-gray-100' layout. Implement admin navigation with role-based access control. Build user management tables with sorting and filtering. Add analytics dashboard with chart components and real-time data."
+    }
+  ]
+}

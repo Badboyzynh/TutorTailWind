@@ -1,0 +1,48 @@
+{
+  "language": "vue",
+  "objective": "mobile",
+  "prompts": [
+    {
+      "id": "vue-native-setup",
+      "title": "Setup Vue Native + Tailwind",
+      "description": "Configuração do projeto Vue Native com Tailwind CSS",
+      "content": "Create a Vue Native project using Vue Native CLI with proper TypeScript setup. Install Tailwind CSS with 'tailwindcss-react-native' or similar mobile-compatible version. Configure the tailwind.config.js for mobile breakpoints and touch interactions. Set up proper folder structure with components, screens, and Vuex store. Implement SafeAreaView and proper mobile layout patterns."
+    },
+    {
+      "id": "vue-mobile-navigation",
+      "title": "Navegação Mobile Vue",
+      "description": "Sistema de navegação para app mobile Vue",
+      "content": "Implement Vue Router Native for mobile navigation. Use stack and tab navigators for screen transitions. Add proper header styling with navigation options. Implement deep linking with proper URL schemes. Add navigation guards and authentication flows with Vue reactive state management."
+    },
+    {
+      "id": "vue-mobile-ui-components",
+      "title": "Componentes UI Mobile Vue",
+      "description": "Componentes essenciais para interface mobile",
+      "content": "Create reusable mobile components using Vue Native and Tailwind CSS. Build Button, Card, Input, and Modal components with proper touch targets (44px minimum). Implement platform-specific styling with Vue computed properties. Add proper accessibility with accessibility attributes. Use TouchableOpacity for interactive elements with proper haptic feedback."
+    },
+    {
+      "id": "vue-mobile-forms",
+      "title": "Formulários Mobile Vue",
+      "description": "Formulários otimizados para mobile",
+      "content": "Build mobile forms using Vue reactive forms with proper validation. Implement keyboard-aware scrolling with KeyboardAvoidingView. Add input types optimized for mobile (email, phone, number). Use proper input styling with 'border border-gray-300 rounded-lg px-4 py-3'. Add form submission with loading states and Vue reactive error handling."
+    },
+    {
+      "id": "vue-mobile-api-integration",
+      "title": "Integração com API Vue",
+      "description": "Consumo de APIs em app mobile Vue",
+      "content": "Implement API integration using Axios with Vue reactive state. Add proper error handling and loading states with Vue refs. Use Vue reactive data for API responses. Implement offline support with AsyncStorage. Handle network connectivity with proper Vue watchers and computed properties."
+    },
+    {
+      "id": "vue-mobile-storage",
+      "title": "Armazenamento Local Vue",
+      "description": "Persistência de dados no dispositivo",
+      "content": "Implement local storage using Vue Native AsyncStorage. Use reactive data for local state persistence. Add data synchronization with remote APIs using Vue watchers. Implement user preferences and app settings with Vuex store. Add proper error handling for storage operations and data migration."
+    },
+    {
+      "id": "vue-mobile-deployment",
+      "title": "Build e Deployment Vue",
+      "description": "Preparação para publicação nas stores",
+      "content": "Configure app.json and build settings for Vue Native. Set up proper app icons and splash screens. Implement proper versioning and build numbers. Configure environment variables for different build variants. Add proper app store metadata and screenshots. Implement code signing and security best practices."
+    }
+  ]
+}
